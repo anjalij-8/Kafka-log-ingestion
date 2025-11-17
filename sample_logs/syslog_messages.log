@@ -1,0 +1,1000 @@
+<76>1 2025-10-29T08:00:00.000+00:00 server-06 sudo 57511 - - Service postgresql started successfully
+<35>1 2025-10-29T08:00:18.000+00:00 server-13 named 41546 - - Failed password for invalid user user9 from 115.90.55.229 port 26695 ssh2
+<0>1 2025-10-29T08:00:36.000+00:00 server-08 sudo 44315 - - Connection from 113.129.176.67:22139 accepted
+<8>1 2025-10-29T08:00:54.000+00:00 server-08 named 6936 - - User user6 logged out
+<49>1 2025-10-29T08:01:12.000+00:00 server-14 httpd 8347 - - Configuration file reloaded
+<50>1 2025-10-29T08:01:30.000+00:00 server-11 httpd 47229 - - Failed password for invalid user user5 from 87.162.152.66 port 32740 ssh2
+<69>1 2025-10-29T08:01:48.000+00:00 server-03 sshd 36503 - - Memory usage critical: 77% used
+<4>1 2025-10-29T08:02:06.000+00:00 server-14 httpd 14055 - - Disk usage on /dev/sda1 is at 58%
+<60>1 2025-10-29T08:02:24.000+00:00 server-16 sudo 9156 - - Accepted publickey for user3 from 17.124.164.38 port 55116 ssh2: RSA SHA256:abc123def456
+<1>1 2025-10-29T08:02:42.000+00:00 server-07 httpd 46981 - - User user5 logged out
+<49>1 2025-10-29T08:03:00.000+00:00 server-16 systemd 12820 - - Starting HTTP server on port 59203
+<37>1 2025-10-29T08:03:18.000+00:00 server-20 named 21406 - - Service httpd started successfully
+<53>1 2025-10-29T08:03:36.000+00:00 server-13 postfix 38068 - - System reboot required
+<7>1 2025-10-29T08:03:54.000+00:00 server-07 postfix 23489 - - Backup completed successfully
+<13>1 2025-10-29T08:04:12.000+00:00 server-01 systemd 10437 - - Connection from 28.108.68.89:37593 accepted
+<54>1 2025-10-29T08:04:30.000+00:00 server-08 firewalld 29199 - - WARNING: Potential security breach detected from 95.116.26.87
+<18>1 2025-10-29T08:04:48.000+00:00 server-15 sudo 33267 - - Accepted publickey for user7 from 107.134.128.31 port 53457 ssh2: RSA SHA256:abc123def456
+<49>1 2025-10-29T08:05:06.000+00:00 server-16 httpd 52510 - - Starting HTTP server on port 58909
+<43>1 2025-10-29T08:05:24.000+00:00 server-02 sudo 31753 - - Service mysql started successfully
+<22>1 2025-10-29T08:05:42.000+00:00 server-17 sudo 50552 - - System reboot required
+<11>1 2025-10-29T08:06:00.000+00:00 server-02 sudo 33615 - - Disk usage on /dev/sda1 is at 67%
+<44>1 2025-10-29T08:06:18.000+00:00 server-09 cron 55928 - - Memory usage critical: 90% used
+<75>1 2025-10-29T08:06:36.000+00:00 server-10 nginx 26284 - - User user10 logged out
+<12>1 2025-10-29T08:06:54.000+00:00 server-02 named 25279 - - pam_unix(sshd:session): session opened for user user6 by (uid=0)
+<28>1 2025-10-29T08:07:12.000+00:00 server-16 systemd 60781 - - pam_unix(sshd:session): session opened for user user2 by (uid=0)
+<55>1 2025-10-29T08:07:30.000+00:00 server-01 named 62192 - - WARNING: Potential security breach detected from 89.111.240.146
+<35>1 2025-10-29T08:07:48.000+00:00 server-07 cron 29648 - - User user1 logged out
+<59>1 2025-10-29T08:08:06.000+00:00 server-05 systemd 48952 - - Configuration file reloaded
+<56>1 2025-10-29T08:08:24.000+00:00 server-13 cron 50570 - - System reboot required
+<31>1 2025-10-29T08:08:42.000+00:00 server-12 systemd 31492 - - Starting HTTP server on port 8069
+<42>1 2025-10-29T08:09:00.000+00:00 server-01 httpd 29480 - - System reboot required
+<61>1 2025-10-29T08:09:18.000+00:00 server-12 sudo 10828 - - Starting HTTP server on port 4640
+<17>1 2025-10-29T08:09:36.000+00:00 server-06 httpd 48096 - - Accepted publickey for user10 from 74.243.173.171 port 37546 ssh2: RSA SHA256:abc123def456
+<53>1 2025-10-29T08:09:54.000+00:00 server-11 kernel 32972 - - System reboot required
+<23>1 2025-10-29T08:10:12.000+00:00 server-04 httpd 31203 - - pam_unix(sshd:session): session opened for user user10 by (uid=0)
+<68>1 2025-10-29T08:10:30.000+00:00 server-06 httpd 50212 - - Disk usage on /dev/sda1 is at 65%
+<17>1 2025-10-29T08:10:48.000+00:00 server-11 httpd 23281 - - Accepted publickey for user1 from 189.138.122.94 port 48205 ssh2: RSA SHA256:abc123def456
+<14>1 2025-10-29T08:11:06.000+00:00 server-15 nginx 31263 - - Disk usage on /dev/sda1 is at 62%
+<23>1 2025-10-29T08:11:24.000+00:00 server-08 systemd 16845 - - Failed password for invalid user user8 from 8.225.174.204 port 10531 ssh2
+<52>1 2025-10-29T08:11:42.000+00:00 server-18 postfix 36015 - - Accepted publickey for user9 from 205.23.44.55 port 16378 ssh2: RSA SHA256:abc123def456
+<55>1 2025-10-29T08:12:00.000+00:00 server-20 cron 34572 - - pam_unix(sshd:session): session opened for user user2 by (uid=0)
+<25>1 2025-10-29T08:12:18.000+00:00 server-14 cron 5082 - - pam_unix(sshd:session): session opened for user user6 by (uid=0)
+<40>1 2025-10-29T08:12:36.000+00:00 server-10 httpd 26253 - - ERROR: Failed to connect to database
+<24>1 2025-10-29T08:12:54.000+00:00 server-17 firewalld 4170 - - Firewall rule added: ACCEPT from 123.59.165.102
+<20>1 2025-10-29T08:13:12.000+00:00 server-08 sshd 51520 - - Starting HTTP server on port 50873
+<46>1 2025-10-29T08:13:30.000+00:00 server-18 postfix 1705 - - pam_unix(sshd:session): session opened for user user9 by (uid=0)
+<39>1 2025-10-29T08:13:48.000+00:00 server-05 systemd 46685 - - Disk usage on /dev/sda1 is at 93%
+<50>1 2025-10-29T08:14:06.000+00:00 server-02 sudo 46476 - - Backup completed successfully
+<67>1 2025-10-29T08:14:24.000+00:00 server-19 sshd 41946 - - Connection from 153.47.210.94:20698 accepted
+<53>1 2025-10-29T08:14:42.000+00:00 server-06 named 19660 - - Configuration file reloaded
+<23>1 2025-10-29T08:15:00.000+00:00 server-12 firewalld 53536 - - Starting HTTP server on port 4819
+<46>1 2025-10-29T08:15:18.000+00:00 server-18 named 4527 - - System reboot required
+<44>1 2025-10-29T08:15:36.000+00:00 server-11 kernel 37209 - - pam_unix(sshd:session): session opened for user user1 by (uid=0)
+<23>1 2025-10-29T08:15:54.000+00:00 server-19 cron 18631 - - Backup completed successfully
+<57>1 2025-10-29T08:16:12.000+00:00 server-03 named 35228 - - Connection from 133.69.164.237:20663 accepted
+<57>1 2025-10-29T08:16:30.000+00:00 server-13 sshd 59224 - - System reboot required
+<2>1 2025-10-29T08:16:48.000+00:00 server-02 nginx 4020 - - Disk usage on /dev/sda1 is at 70%
+<29>1 2025-10-29T08:17:06.000+00:00 server-16 named 48210 - - Connection from 142.96.39.198:46273 accepted
+<71>1 2025-10-29T08:17:24.000+00:00 server-13 systemd 50173 - - Starting HTTP server on port 27400
+<17>1 2025-10-29T08:17:42.000+00:00 server-03 sshd 40837 - - Backup completed successfully
+<15>1 2025-10-29T08:18:00.000+00:00 server-20 httpd 65462 - - Firewall rule added: ACCEPT from 221.63.238.44
+<41>1 2025-10-29T08:18:18.000+00:00 server-20 named 21879 - - Failed password for invalid user user1 from 166.34.25.114 port 58009 ssh2
+<22>1 2025-10-29T08:18:36.000+00:00 server-15 sshd 8523 - - System reboot required
+<17>1 2025-10-29T08:18:54.000+00:00 server-14 sshd 42402 - - Memory usage critical: 82% used
+<26>1 2025-10-29T08:19:12.000+00:00 server-11 nginx 60178 - - Starting HTTP server on port 51407
+<9>1 2025-10-29T08:19:30.000+00:00 server-06 httpd 37749 - - Starting HTTP server on port 43811
+<8>1 2025-10-29T08:19:48.000+00:00 server-17 systemd 63009 - - Connection from 205.233.15.222:15505 accepted
+<63>1 2025-10-29T08:20:06.000+00:00 server-12 firewalld 47851 - - Starting HTTP server on port 8638
+<21>1 2025-10-29T08:20:24.000+00:00 server-03 firewalld 8963 - - Memory usage critical: 89% used
+<28>1 2025-10-29T08:20:42.000+00:00 server-09 named 16744 - - Connection from 39.93.117.225:35463 accepted
+<38>1 2025-10-29T08:21:00.000+00:00 server-05 postfix 39051 - - WARNING: Potential security breach detected from 161.163.240.58
+<2>1 2025-10-29T08:21:18.000+00:00 server-16 sudo 2233 - - pam_unix(sshd:session): session opened for user user4 by (uid=0)
+<54>1 2025-10-29T08:21:36.000+00:00 server-10 named 40404 - - Service httpd started successfully
+<52>1 2025-10-29T08:21:54.000+00:00 server-15 systemd 61601 - - Service mysql started successfully
+<68>1 2025-10-29T08:22:12.000+00:00 server-20 postfix 53071 - - Connection from 123.179.222.83:59713 accepted
+<62>1 2025-10-29T08:22:30.000+00:00 server-03 httpd 7114 - - User user1 logged out
+<1>1 2025-10-29T08:22:48.000+00:00 server-10 cron 61462 - - Connection from 126.175.198.128:3081 accepted
+<54>1 2025-10-29T08:23:06.000+00:00 server-02 sudo 12676 - - Firewall rule added: ACCEPT from 111.104.230.165
+<27>1 2025-10-29T08:23:24.000+00:00 server-09 cron 18556 - - Starting HTTP server on port 46102
+<48>1 2025-10-29T08:23:42.000+00:00 server-01 sshd 31971 - - User user6 logged out
+<58>1 2025-10-29T08:24:00.000+00:00 server-07 nginx 48293 - - System reboot required
+<40>1 2025-10-29T08:24:18.000+00:00 server-14 systemd 11226 - - ERROR: Failed to connect to database
+<25>1 2025-10-29T08:24:36.000+00:00 server-19 firewalld 28308 - - Accepted publickey for user4 from 166.167.130.42 port 30977 ssh2: RSA SHA256:abc123def456
+<33>1 2025-10-29T08:24:54.000+00:00 server-06 firewalld 53356 - - Service httpd started successfully
+<50>1 2025-10-29T08:25:12.000+00:00 server-17 sshd 30683 - - Connection from 136.153.132.80:57928 accepted
+<46>1 2025-10-29T08:25:30.000+00:00 server-20 sudo 14312 - - Accepted publickey for user3 from 125.20.159.21 port 30043 ssh2: RSA SHA256:abc123def456
+<62>1 2025-10-29T08:25:48.000+00:00 server-15 cron 26890 - - Starting HTTP server on port 36000
+<51>1 2025-10-29T08:26:06.000+00:00 server-11 sshd 28857 - - WARNING: Potential security breach detected from 8.51.115.113
+<28>1 2025-10-29T08:26:24.000+00:00 server-05 kernel 56373 - - Disk usage on /dev/sda1 is at 57%
+<30>1 2025-10-29T08:26:42.000+00:00 server-10 systemd 13516 - - Connection from 38.167.69.109:33628 accepted
+<7>1 2025-10-29T08:27:00.000+00:00 server-09 nginx 41249 - - Firewall rule added: ACCEPT from 104.61.26.234
+<65>1 2025-10-29T08:27:18.000+00:00 server-07 cron 2435 - - User user2 logged out
+<74>1 2025-10-29T08:27:36.000+00:00 server-09 sudo 53450 - - Backup completed successfully
+<1>1 2025-10-29T08:27:54.000+00:00 server-11 sudo 12098 - - Disk usage on /dev/sda1 is at 53%
+<18>1 2025-10-29T08:28:12.000+00:00 server-20 nginx 3804 - - Accepted publickey for user9 from 66.117.87.175 port 20653 ssh2: RSA SHA256:abc123def456
+<18>1 2025-10-29T08:28:30.000+00:00 server-08 httpd 52692 - - Service httpd started successfully
+<72>1 2025-10-29T08:28:48.000+00:00 server-06 sudo 59465 - - Configuration file reloaded
+<78>1 2025-10-29T08:29:06.000+00:00 server-18 httpd 31873 - - Backup completed successfully
+<14>1 2025-10-29T08:29:24.000+00:00 server-07 named 23639 - - pam_unix(sshd:session): session opened for user user3 by (uid=0)
+<42>1 2025-10-29T08:29:42.000+00:00 server-17 postfix 57627 - - ERROR: Failed to connect to database
+<51>1 2025-10-29T08:30:00.000+00:00 server-13 nginx 5017 - - Configuration file reloaded
+<11>1 2025-10-29T08:30:18.000+00:00 server-18 named 8936 - - WARNING: Potential security breach detected from 203.234.226.5
+<24>1 2025-10-29T08:30:36.000+00:00 server-15 firewalld 32657 - - Configuration file reloaded
+<9>1 2025-10-29T08:30:54.000+00:00 server-17 httpd 33692 - - WARNING: Potential security breach detected from 197.169.96.195
+<31>1 2025-10-29T08:31:12.000+00:00 server-11 nginx 65005 - - Connection from 89.212.32.21:52218 accepted
+<11>1 2025-10-29T08:31:30.000+00:00 server-07 postfix 24280 - - Connection from 47.42.151.84:36361 accepted
+<79>1 2025-10-29T08:31:48.000+00:00 server-14 httpd 56527 - - Disk usage on /dev/sda1 is at 51%
+<21>1 2025-10-29T08:32:06.000+00:00 server-13 systemd 57816 - - System reboot required
+<2>1 2025-10-29T08:32:24.000+00:00 server-03 nginx 52337 - - ERROR: Failed to connect to database
+<67>1 2025-10-29T08:32:42.000+00:00 server-20 nginx 11776 - - pam_unix(sshd:session): session opened for user user2 by (uid=0)
+<56>1 2025-10-29T08:33:00.000+00:00 server-14 httpd 26541 - - ERROR: Failed to connect to database
+<7>1 2025-10-29T08:33:18.000+00:00 server-07 cron 10672 - - User user1 logged out
+<33>1 2025-10-29T08:33:36.000+00:00 server-07 cron 6350 - - System reboot required
+<57>1 2025-10-29T08:33:54.000+00:00 server-01 firewalld 53563 - - User user8 logged out
+<33>1 2025-10-29T08:34:12.000+00:00 server-03 sudo 61291 - - System reboot required
+<10>1 2025-10-29T08:34:30.000+00:00 server-10 named 57060 - - Failed password for invalid user user9 from 30.224.46.103 port 38286 ssh2
+<79>1 2025-10-29T08:34:48.000+00:00 server-20 cron 9235 - - pam_unix(sshd:session): session opened for user user1 by (uid=0)
+<12>1 2025-10-29T08:35:06.000+00:00 server-07 sudo 41094 - - ERROR: Failed to connect to database
+<60>1 2025-10-29T08:35:24.000+00:00 server-16 cron 53112 - - Backup completed successfully
+<12>1 2025-10-29T08:35:42.000+00:00 server-07 cron 3428 - - Firewall rule added: ACCEPT from 157.252.212.84
+<58>1 2025-10-29T08:36:00.000+00:00 server-19 cron 61689 - - System reboot required
+<18>1 2025-10-29T08:36:18.000+00:00 server-18 cron 55559 - - pam_unix(sshd:session): session opened for user user2 by (uid=0)
+<53>1 2025-10-29T08:36:36.000+00:00 server-11 systemd 43699 - - Memory usage critical: 51% used
+<46>1 2025-10-29T08:36:54.000+00:00 server-03 nginx 42279 - - Connection from 26.165.171.210:32717 accepted
+<27>1 2025-10-29T08:37:12.000+00:00 server-19 systemd 27183 - - ERROR: Failed to connect to database
+<1>1 2025-10-29T08:37:30.000+00:00 server-07 sudo 49044 - - Connection from 181.76.204.188:42663 accepted
+<77>1 2025-10-29T08:37:48.000+00:00 server-16 postfix 38971 - - System reboot required
+<4>1 2025-10-29T08:38:06.000+00:00 server-10 systemd 35774 - - User user9 logged out
+<36>1 2025-10-29T08:38:24.000+00:00 server-04 nginx 14802 - - User user7 logged out
+<55>1 2025-10-29T08:38:42.000+00:00 server-06 systemd 41489 - - System reboot required
+<29>1 2025-10-29T08:39:00.000+00:00 server-08 cron 33739 - - WARNING: Potential security breach detected from 52.148.31.236
+<8>1 2025-10-29T08:39:18.000+00:00 server-01 httpd 32329 - - Disk usage on /dev/sda1 is at 81%
+<31>1 2025-10-29T08:39:36.000+00:00 server-01 nginx 57582 - - Service httpd started successfully
+<0>1 2025-10-29T08:39:54.000+00:00 server-04 cron 45664 - - Failed password for invalid user user3 from 82.201.82.208 port 13119 ssh2
+<49>1 2025-10-29T08:40:12.000+00:00 server-04 httpd 8612 - - User user7 logged out
+<24>1 2025-10-29T08:40:30.000+00:00 server-07 httpd 62044 - - ERROR: Failed to connect to database
+<34>1 2025-10-29T08:40:48.000+00:00 server-05 postfix 9177 - - Backup completed successfully
+<76>1 2025-10-29T08:41:06.000+00:00 server-07 postfix 19320 - - Service postgresql started successfully
+<46>1 2025-10-29T08:41:24.000+00:00 server-10 systemd 1277 - - Memory usage critical: 50% used
+<64>1 2025-10-29T08:41:42.000+00:00 server-05 sshd 50524 - - Accepted publickey for user8 from 114.183.178.187 port 26608 ssh2: RSA SHA256:abc123def456
+<31>1 2025-10-29T08:42:00.000+00:00 server-14 nginx 19566 - - pam_unix(sshd:session): session opened for user user2 by (uid=0)
+<67>1 2025-10-29T08:42:18.000+00:00 server-07 systemd 64247 - - System reboot required
+<65>1 2025-10-29T08:42:36.000+00:00 server-18 kernel 47075 - - Backup completed successfully
+<70>1 2025-10-29T08:42:54.000+00:00 server-15 httpd 19535 - - Backup completed successfully
+<55>1 2025-10-29T08:43:12.000+00:00 server-03 nginx 31922 - - Failed password for invalid user user10 from 5.100.99.9 port 21035 ssh2
+<27>1 2025-10-29T08:43:30.000+00:00 server-17 httpd 38295 - - Disk usage on /dev/sda1 is at 54%
+<46>1 2025-10-29T08:43:48.000+00:00 server-09 httpd 29781 - - Accepted publickey for user2 from 53.132.183.29 port 63846 ssh2: RSA SHA256:abc123def456
+<78>1 2025-10-29T08:44:06.000+00:00 server-07 nginx 22485 - - WARNING: Potential security breach detected from 164.227.123.147
+<42>1 2025-10-29T08:44:24.000+00:00 server-12 httpd 27687 - - Backup completed successfully
+<3>1 2025-10-29T08:44:42.000+00:00 server-07 named 44069 - - Starting HTTP server on port 33762
+<24>1 2025-10-29T08:45:00.000+00:00 server-03 kernel 57458 - - System reboot required
+<75>1 2025-10-29T08:45:18.000+00:00 server-13 nginx 10643 - - Memory usage critical: 84% used
+<78>1 2025-10-29T08:45:36.000+00:00 server-16 named 39860 - - User user4 logged out
+<26>1 2025-10-29T08:45:54.000+00:00 server-19 firewalld 45778 - - pam_unix(sshd:session): session opened for user user1 by (uid=0)
+<55>1 2025-10-29T08:46:12.000+00:00 server-09 firewalld 34256 - - Configuration file reloaded
+<74>1 2025-10-29T08:46:30.000+00:00 server-02 postfix 7935 - - pam_unix(sshd:session): session opened for user user7 by (uid=0)
+<7>1 2025-10-29T08:46:48.000+00:00 server-11 postfix 14739 - - Firewall rule added: ACCEPT from 207.133.132.136
+<38>1 2025-10-29T08:47:06.000+00:00 server-12 sshd 9728 - - Memory usage critical: 75% used
+<75>1 2025-10-29T08:47:24.000+00:00 server-01 nginx 22255 - - Configuration file reloaded
+<56>1 2025-10-29T08:47:42.000+00:00 server-09 firewalld 7196 - - Firewall rule added: ACCEPT from 106.197.25.54
+<36>1 2025-10-29T08:48:00.000+00:00 server-17 systemd 3020 - - Firewall rule added: ACCEPT from 141.205.49.210
+<25>1 2025-10-29T08:48:18.000+00:00 server-02 postfix 17562 - - Accepted publickey for user7 from 182.34.48.170 port 17856 ssh2: RSA SHA256:abc123def456
+<30>1 2025-10-29T08:48:36.000+00:00 server-16 firewalld 43145 - - Accepted publickey for user5 from 194.114.86.141 port 60687 ssh2: RSA SHA256:abc123def456
+<46>1 2025-10-29T08:48:54.000+00:00 server-04 kernel 39063 - - Backup completed successfully
+<70>1 2025-10-29T08:49:12.000+00:00 server-09 httpd 43776 - - Service redis started successfully
+<39>1 2025-10-29T08:49:30.000+00:00 server-10 httpd 22497 - - pam_unix(sshd:session): session opened for user user6 by (uid=0)
+<25>1 2025-10-29T08:49:48.000+00:00 server-01 postfix 24366 - - User user5 logged out
+<52>1 2025-10-29T08:50:06.000+00:00 server-17 systemd 31523 - - Disk usage on /dev/sda1 is at 94%
+<56>1 2025-10-29T08:50:24.000+00:00 server-16 sudo 60562 - - Disk usage on /dev/sda1 is at 55%
+<17>1 2025-10-29T08:50:42.000+00:00 server-14 httpd 13886 - - Service httpd started successfully
+<72>1 2025-10-29T08:51:00.000+00:00 server-10 sshd 40096 - - Configuration file reloaded
+<39>1 2025-10-29T08:51:18.000+00:00 server-15 systemd 12534 - - Firewall rule added: ACCEPT from 33.249.210.75
+<28>1 2025-10-29T08:51:36.000+00:00 server-20 httpd 1903 - - Starting HTTP server on port 40062
+<12>1 2025-10-29T08:51:54.000+00:00 server-15 sudo 4906 - - ERROR: Failed to connect to database
+<39>1 2025-10-29T08:52:12.000+00:00 server-11 named 43275 - - Memory usage critical: 79% used
+<63>1 2025-10-29T08:52:30.000+00:00 server-13 nginx 26002 - - pam_unix(sshd:session): session opened for user user7 by (uid=0)
+<43>1 2025-10-29T08:52:48.000+00:00 server-05 sudo 12888 - - Starting HTTP server on port 34727
+<15>1 2025-10-29T08:53:06.000+00:00 server-10 named 18539 - - System reboot required
+<66>1 2025-10-29T08:53:24.000+00:00 server-08 kernel 30248 - - Memory usage critical: 91% used
+<50>1 2025-10-29T08:53:42.000+00:00 server-01 named 29204 - - WARNING: Potential security breach detected from 161.47.25.134
+<64>1 2025-10-29T08:54:00.000+00:00 server-19 sshd 19956 - - Configuration file reloaded
+<3>1 2025-10-29T08:54:18.000+00:00 server-18 kernel 60915 - - Connection from 53.226.66.101:34692 accepted
+<11>1 2025-10-29T08:54:36.000+00:00 server-11 postfix 45031 - - Configuration file reloaded
+<51>1 2025-10-29T08:54:54.000+00:00 server-14 sshd 37767 - - Starting HTTP server on port 31723
+<18>1 2025-10-29T08:55:12.000+00:00 server-17 firewalld 55192 - - Connection from 28.238.174.41:1143 accepted
+<75>1 2025-10-29T08:55:30.000+00:00 server-01 systemd 53611 - - pam_unix(sshd:session): session opened for user user9 by (uid=0)
+<56>1 2025-10-29T08:55:48.000+00:00 server-02 httpd 24338 - - Firewall rule added: ACCEPT from 104.253.64.128
+<33>1 2025-10-29T08:56:06.000+00:00 server-14 postfix 56485 - - Disk usage on /dev/sda1 is at 76%
+<68>1 2025-10-29T08:56:24.000+00:00 server-06 sudo 61668 - - System reboot required
+<3>1 2025-10-29T08:56:42.000+00:00 server-04 postfix 14974 - - Disk usage on /dev/sda1 is at 54%
+<72>1 2025-10-29T08:57:00.000+00:00 server-13 sudo 41370 - - Failed password for invalid user user7 from 161.241.159.88 port 38955 ssh2
+<72>1 2025-10-29T08:57:18.000+00:00 server-19 httpd 34159 - - Disk usage on /dev/sda1 is at 68%
+<27>1 2025-10-29T08:57:36.000+00:00 server-08 named 51856 - - pam_unix(sshd:session): session opened for user user2 by (uid=0)
+<8>1 2025-10-29T08:57:54.000+00:00 server-10 systemd 60602 - - System reboot required
+<27>1 2025-10-29T08:58:12.000+00:00 server-18 nginx 1945 - - ERROR: Failed to connect to database
+<18>1 2025-10-29T08:58:30.000+00:00 server-04 httpd 42544 - - Accepted publickey for user5 from 101.131.236.15 port 44318 ssh2: RSA SHA256:abc123def456
+<3>1 2025-10-29T08:58:48.000+00:00 server-12 postfix 7413 - - System reboot required
+<18>1 2025-10-29T08:59:06.000+00:00 server-08 firewalld 30867 - - Starting HTTP server on port 51645
+<3>1 2025-10-29T08:59:24.000+00:00 server-12 postfix 21000 - - System reboot required
+<43>1 2025-10-29T08:59:42.000+00:00 server-15 sshd 44260 - - Service postgresql started successfully
+<61>1 2025-10-29T09:00:00.000+00:00 server-13 sudo 40291 - - System reboot required
+<75>1 2025-10-29T09:00:18.000+00:00 server-14 sshd 7332 - - System reboot required
+<25>1 2025-10-29T09:00:36.000+00:00 server-01 sudo 63689 - - Memory usage critical: 68% used
+<22>1 2025-10-29T09:00:54.000+00:00 server-17 sshd 48235 - - Disk usage on /dev/sda1 is at 85%
+<5>1 2025-10-29T09:01:12.000+00:00 server-14 named 19363 - - Backup completed successfully
+<76>1 2025-10-29T09:01:30.000+00:00 server-08 sudo 38839 - - Connection from 83.57.135.33:51349 accepted
+<15>1 2025-10-29T09:01:48.000+00:00 server-09 named 12541 - - ERROR: Failed to connect to database
+<72>1 2025-10-29T09:02:06.000+00:00 server-12 sudo 4153 - - Configuration file reloaded
+<38>1 2025-10-29T09:02:24.000+00:00 server-08 httpd 41898 - - System reboot required
+<73>1 2025-10-29T09:02:42.000+00:00 server-11 nginx 65186 - - User user1 logged out
+<11>1 2025-10-29T09:03:00.000+00:00 server-18 sudo 45486 - - Disk usage on /dev/sda1 is at 50%
+<71>1 2025-10-29T09:03:18.000+00:00 server-07 named 57361 - - Memory usage critical: 79% used
+<8>1 2025-10-29T09:03:36.000+00:00 server-19 cron 24793 - - Connection from 50.76.234.39:44447 accepted
+<7>1 2025-10-29T09:03:54.000+00:00 server-09 named 50784 - - Failed password for invalid user user4 from 193.231.99.40 port 51766 ssh2
+<43>1 2025-10-29T09:04:12.000+00:00 server-14 postfix 10152 - - pam_unix(sshd:session): session opened for user user5 by (uid=0)
+<33>1 2025-10-29T09:04:30.000+00:00 server-07 sshd 3234 - - Accepted publickey for user9 from 11.19.100.214 port 61356 ssh2: RSA SHA256:abc123def456
+<50>1 2025-10-29T09:04:48.000+00:00 server-17 postfix 4659 - - Backup completed successfully
+<18>1 2025-10-29T09:05:06.000+00:00 server-20 kernel 11311 - - Firewall rule added: ACCEPT from 200.62.206.146
+<77>1 2025-10-29T09:05:24.000+00:00 server-09 firewalld 10672 - - Failed password for invalid user user1 from 109.21.93.132 port 23300 ssh2
+<58>1 2025-10-29T09:05:42.000+00:00 server-02 postfix 22840 - - Configuration file reloaded
+<17>1 2025-10-29T09:06:00.000+00:00 server-15 named 47319 - - Service httpd started successfully
+<49>1 2025-10-29T09:06:18.000+00:00 server-10 sudo 55472 - - pam_unix(sshd:session): session opened for user user3 by (uid=0)
+<22>1 2025-10-29T09:06:36.000+00:00 server-01 kernel 39674 - - System reboot required
+<2>1 2025-10-29T09:06:54.000+00:00 server-11 kernel 3510 - - pam_unix(sshd:session): session opened for user user6 by (uid=0)
+<23>1 2025-10-29T09:07:12.000+00:00 server-06 sudo 11037 - - Configuration file reloaded
+<55>1 2025-10-29T09:07:30.000+00:00 server-15 named 57261 - - Disk usage on /dev/sda1 is at 86%
+<44>1 2025-10-29T09:07:48.000+00:00 server-08 httpd 58652 - - Backup completed successfully
+<8>1 2025-10-29T09:08:06.000+00:00 server-14 kernel 50836 - - WARNING: Potential security breach detected from 131.3.133.126
+<36>1 2025-10-29T09:08:24.000+00:00 server-20 postfix 21925 - - Service mysql started successfully
+<45>1 2025-10-29T09:08:42.000+00:00 server-07 nginx 47401 - - Starting HTTP server on port 22765
+<20>1 2025-10-29T09:09:00.000+00:00 server-10 systemd 57263 - - pam_unix(sshd:session): session opened for user user2 by (uid=0)
+<38>1 2025-10-29T09:09:18.000+00:00 server-01 sudo 25452 - - ERROR: Failed to connect to database
+<61>1 2025-10-29T09:09:36.000+00:00 server-08 postfix 25963 - - Starting HTTP server on port 3839
+<70>1 2025-10-29T09:09:54.000+00:00 server-16 named 8399 - - Failed password for invalid user user9 from 213.250.116.1 port 23021 ssh2
+<55>1 2025-10-29T09:10:12.000+00:00 server-17 named 56550 - - Accepted publickey for user3 from 104.187.27.214 port 20345 ssh2: RSA SHA256:abc123def456
+<47>1 2025-10-29T09:10:30.000+00:00 server-17 firewalld 29098 - - Failed password for invalid user user5 from 64.38.39.179 port 47921 ssh2
+<59>1 2025-10-29T09:10:48.000+00:00 server-13 cron 62355 - - WARNING: Potential security breach detected from 78.132.41.41
+<59>1 2025-10-29T09:11:06.000+00:00 server-13 postfix 60296 - - pam_unix(sshd:session): session opened for user user8 by (uid=0)
+<43>1 2025-10-29T09:11:24.000+00:00 server-08 systemd 22357 - - System reboot required
+<65>1 2025-10-29T09:11:42.000+00:00 server-11 postfix 64956 - - Failed password for invalid user user3 from 8.105.109.13 port 20617 ssh2
+<12>1 2025-10-29T09:12:00.000+00:00 server-12 cron 3071 - - pam_unix(sshd:session): session opened for user user10 by (uid=0)
+<34>1 2025-10-29T09:12:18.000+00:00 server-04 sshd 60541 - - System reboot required
+<33>1 2025-10-29T09:12:36.000+00:00 server-13 systemd 37611 - - System reboot required
+<45>1 2025-10-29T09:12:54.000+00:00 server-18 sudo 40231 - - Accepted publickey for user6 from 82.170.236.153 port 18477 ssh2: RSA SHA256:abc123def456
+<22>1 2025-10-29T09:13:12.000+00:00 server-01 kernel 5833 - - Connection from 69.189.132.121:23638 accepted
+<8>1 2025-10-29T09:13:30.000+00:00 server-10 systemd 48796 - - WARNING: Potential security breach detected from 97.112.6.17
+<46>1 2025-10-29T09:13:48.000+00:00 server-05 firewalld 17645 - - System reboot required
+<75>1 2025-10-29T09:14:06.000+00:00 server-01 systemd 1797 - - Accepted publickey for user10 from 42.98.34.189 port 11677 ssh2: RSA SHA256:abc123def456
+<45>1 2025-10-29T09:14:24.000+00:00 server-05 postfix 44332 - - Memory usage critical: 62% used
+<71>1 2025-10-29T09:14:42.000+00:00 server-07 named 52715 - - Backup completed successfully
+<22>1 2025-10-29T09:15:00.000+00:00 server-16 httpd 20143 - - ERROR: Failed to connect to database
+<12>1 2025-10-29T09:15:18.000+00:00 server-12 kernel 35028 - - Backup completed successfully
+<60>1 2025-10-29T09:15:36.000+00:00 server-16 kernel 24463 - - Disk usage on /dev/sda1 is at 79%
+<49>1 2025-10-29T09:15:54.000+00:00 server-03 cron 12037 - - Configuration file reloaded
+<79>1 2025-10-29T09:16:12.000+00:00 server-11 httpd 23653 - - System reboot required
+<32>1 2025-10-29T09:16:30.000+00:00 server-03 cron 22710 - - Memory usage critical: 89% used
+<26>1 2025-10-29T09:16:48.000+00:00 server-19 systemd 37793 - - WARNING: Potential security breach detected from 24.155.128.42
+<78>1 2025-10-29T09:17:06.000+00:00 server-04 systemd 63152 - - User user8 logged out
+<49>1 2025-10-29T09:17:24.000+00:00 server-09 sudo 16877 - - pam_unix(sshd:session): session opened for user user8 by (uid=0)
+<63>1 2025-10-29T09:17:42.000+00:00 server-10 sshd 54160 - - Failed password for invalid user user4 from 112.101.58.248 port 23163 ssh2
+<46>1 2025-10-29T09:18:00.000+00:00 server-07 nginx 23650 - - User user3 logged out
+<73>1 2025-10-29T09:18:18.000+00:00 server-16 kernel 15408 - - Starting HTTP server on port 27920
+<48>1 2025-10-29T09:18:36.000+00:00 server-01 systemd 35236 - - Configuration file reloaded
+<52>1 2025-10-29T09:18:54.000+00:00 server-13 kernel 41792 - - Failed password for invalid user user10 from 160.211.20.73 port 30837 ssh2
+<18>1 2025-10-29T09:19:12.000+00:00 server-18 systemd 44070 - - Accepted publickey for user2 from 117.70.38.46 port 24622 ssh2: RSA SHA256:abc123def456
+<28>1 2025-10-29T09:19:30.000+00:00 server-10 nginx 64762 - - Accepted publickey for user3 from 15.5.214.205 port 27112 ssh2: RSA SHA256:abc123def456
+<19>1 2025-10-29T09:19:48.000+00:00 server-06 named 44811 - - Failed password for invalid user user6 from 92.160.172.129 port 64209 ssh2
+<14>1 2025-10-29T09:20:06.000+00:00 server-20 cron 44573 - - Configuration file reloaded
+<72>1 2025-10-29T09:20:24.000+00:00 server-12 kernel 17684 - - Starting HTTP server on port 38418
+<29>1 2025-10-29T09:20:42.000+00:00 server-09 kernel 14308 - - System reboot required
+<30>1 2025-10-29T09:21:00.000+00:00 server-12 kernel 58309 - - Connection from 165.190.143.27:9902 accepted
+<32>1 2025-10-29T09:21:18.000+00:00 server-09 firewalld 27953 - - Failed password for invalid user user7 from 42.167.182.221 port 6520 ssh2
+<60>1 2025-10-29T09:21:36.000+00:00 server-13 kernel 15436 - - Service postgresql started successfully
+<31>1 2025-10-29T09:21:54.000+00:00 server-04 cron 17016 - - Service mysql started successfully
+<13>1 2025-10-29T09:22:12.000+00:00 server-01 cron 58330 - - pam_unix(sshd:session): session opened for user user5 by (uid=0)
+<61>1 2025-10-29T09:22:30.000+00:00 server-03 systemd 38728 - - Firewall rule added: ACCEPT from 41.229.162.152
+<30>1 2025-10-29T09:22:48.000+00:00 server-05 nginx 11721 - - Disk usage on /dev/sda1 is at 76%
+<64>1 2025-10-29T09:23:06.000+00:00 server-11 cron 63713 - - Accepted publickey for user4 from 189.175.177.197 port 30770 ssh2: RSA SHA256:abc123def456
+<48>1 2025-10-29T09:23:24.000+00:00 server-08 named 61619 - - Firewall rule added: ACCEPT from 130.194.45.87
+<16>1 2025-10-29T09:23:42.000+00:00 server-14 kernel 8094 - - Accepted publickey for user9 from 113.155.170.197 port 5282 ssh2: RSA SHA256:abc123def456
+<79>1 2025-10-29T09:24:00.000+00:00 server-10 named 20888 - - System reboot required
+<54>1 2025-10-29T09:24:18.000+00:00 server-03 postfix 36002 - - Starting HTTP server on port 41865
+<55>1 2025-10-29T09:24:36.000+00:00 server-19 sshd 61805 - - Firewall rule added: ACCEPT from 56.44.139.206
+<74>1 2025-10-29T09:24:54.000+00:00 server-17 systemd 45891 - - pam_unix(sshd:session): session opened for user user5 by (uid=0)
+<12>1 2025-10-29T09:25:12.000+00:00 server-12 named 3937 - - WARNING: Potential security breach detected from 6.155.28.169
+<15>1 2025-10-29T09:25:30.000+00:00 server-03 firewalld 10493 - - Backup completed successfully
+<28>1 2025-10-29T09:25:48.000+00:00 server-04 postfix 65009 - - Disk usage on /dev/sda1 is at 84%
+<33>1 2025-10-29T09:26:06.000+00:00 server-04 httpd 16604 - - WARNING: Potential security breach detected from 156.159.187.183
+<17>1 2025-10-29T09:26:24.000+00:00 server-19 kernel 21765 - - pam_unix(sshd:session): session opened for user user5 by (uid=0)
+<42>1 2025-10-29T09:26:42.000+00:00 server-10 named 54285 - - Configuration file reloaded
+<59>1 2025-10-29T09:27:00.000+00:00 server-01 httpd 32487 - - User user8 logged out
+<49>1 2025-10-29T09:27:18.000+00:00 server-17 named 14237 - - Configuration file reloaded
+<17>1 2025-10-29T09:27:36.000+00:00 server-02 httpd 13652 - - ERROR: Failed to connect to database
+<49>1 2025-10-29T09:27:54.000+00:00 server-19 firewalld 9846 - - Firewall rule added: ACCEPT from 209.46.201.73
+<5>1 2025-10-29T09:28:12.000+00:00 server-14 kernel 29451 - - Configuration file reloaded
+<48>1 2025-10-29T09:28:30.000+00:00 server-18 sudo 32757 - - Memory usage critical: 77% used
+<65>1 2025-10-29T09:28:48.000+00:00 server-20 postfix 21520 - - Configuration file reloaded
+<17>1 2025-10-29T09:29:06.000+00:00 server-11 cron 33964 - - WARNING: Potential security breach detected from 2.145.213.8
+<72>1 2025-10-29T09:29:24.000+00:00 server-18 httpd 21470 - - System reboot required
+<42>1 2025-10-29T09:29:42.000+00:00 server-11 systemd 27882 - - Accepted publickey for user7 from 96.163.74.114 port 4565 ssh2: RSA SHA256:abc123def456
+<74>1 2025-10-29T09:30:00.000+00:00 server-02 kernel 41562 - - Accepted publickey for user8 from 90.32.80.176 port 55162 ssh2: RSA SHA256:abc123def456
+<4>1 2025-10-29T09:30:18.000+00:00 server-17 nginx 39369 - - WARNING: Potential security breach detected from 216.4.63.249
+<70>1 2025-10-29T09:30:36.000+00:00 server-10 systemd 30349 - - pam_unix(sshd:session): session opened for user user10 by (uid=0)
+<66>1 2025-10-29T09:30:54.000+00:00 server-10 firewalld 49638 - - WARNING: Potential security breach detected from 198.252.145.132
+<28>1 2025-10-29T09:31:12.000+00:00 server-06 firewalld 54766 - - pam_unix(sshd:session): session opened for user user8 by (uid=0)
+<67>1 2025-10-29T09:31:30.000+00:00 server-19 kernel 31993 - - Configuration file reloaded
+<43>1 2025-10-29T09:31:48.000+00:00 server-06 named 46671 - - Memory usage critical: 66% used
+<7>1 2025-10-29T09:32:06.000+00:00 server-19 firewalld 54548 - - Failed password for invalid user user8 from 138.244.214.68 port 39745 ssh2
+<75>1 2025-10-29T09:32:24.000+00:00 server-02 sudo 56961 - - Disk usage on /dev/sda1 is at 68%
+<5>1 2025-10-29T09:32:42.000+00:00 server-05 named 29806 - - Configuration file reloaded
+<38>1 2025-10-29T09:33:00.000+00:00 server-03 systemd 56304 - - pam_unix(sshd:session): session opened for user user4 by (uid=0)
+<38>1 2025-10-29T09:33:18.000+00:00 server-19 kernel 44988 - - Connection from 200.94.183.44:62664 accepted
+<78>1 2025-10-29T09:33:36.000+00:00 server-09 firewalld 51509 - - Configuration file reloaded
+<50>1 2025-10-29T09:33:54.000+00:00 server-14 cron 36619 - - WARNING: Potential security breach detected from 67.14.199.87
+<22>1 2025-10-29T09:34:12.000+00:00 server-05 nginx 12317 - - pam_unix(sshd:session): session opened for user user5 by (uid=0)
+<3>1 2025-10-29T09:34:30.000+00:00 server-01 sudo 35040 - - pam_unix(sshd:session): session opened for user user6 by (uid=0)
+<40>1 2025-10-29T09:34:48.000+00:00 server-02 sudo 47427 - - Connection from 157.38.171.224:41214 accepted
+<11>1 2025-10-29T09:35:06.000+00:00 server-13 sshd 60701 - - ERROR: Failed to connect to database
+<16>1 2025-10-29T09:35:24.000+00:00 server-01 systemd 58729 - - System reboot required
+<37>1 2025-10-29T09:35:42.000+00:00 server-02 systemd 30617 - - Firewall rule added: ACCEPT from 216.159.13.224
+<55>1 2025-10-29T09:36:00.000+00:00 server-12 firewalld 17921 - - Configuration file reloaded
+<74>1 2025-10-29T09:36:18.000+00:00 server-10 systemd 54240 - - Memory usage critical: 69% used
+<70>1 2025-10-29T09:36:36.000+00:00 server-05 postfix 12071 - - pam_unix(sshd:session): session opened for user user4 by (uid=0)
+<36>1 2025-10-29T09:36:54.000+00:00 server-17 systemd 15025 - - ERROR: Failed to connect to database
+<5>1 2025-10-29T09:37:12.000+00:00 server-14 sudo 28787 - - Backup completed successfully
+<52>1 2025-10-29T09:37:30.000+00:00 server-14 systemd 56928 - - Disk usage on /dev/sda1 is at 55%
+<7>1 2025-10-29T09:37:48.000+00:00 server-12 sshd 61582 - - ERROR: Failed to connect to database
+<62>1 2025-10-29T09:38:06.000+00:00 server-15 named 12811 - - Firewall rule added: ACCEPT from 14.129.136.45
+<33>1 2025-10-29T09:38:24.000+00:00 server-15 firewalld 54992 - - Configuration file reloaded
+<77>1 2025-10-29T09:38:42.000+00:00 server-10 postfix 6452 - - Disk usage on /dev/sda1 is at 86%
+<66>1 2025-10-29T09:39:00.000+00:00 server-16 nginx 42728 - - Configuration file reloaded
+<15>1 2025-10-29T09:39:18.000+00:00 server-19 kernel 31032 - - Accepted publickey for user8 from 182.188.214.117 port 49807 ssh2: RSA SHA256:abc123def456
+<41>1 2025-10-29T09:39:36.000+00:00 server-03 firewalld 40505 - - User user2 logged out
+<4>1 2025-10-29T09:39:54.000+00:00 server-01 systemd 27700 - - Starting HTTP server on port 33506
+<28>1 2025-10-29T09:40:12.000+00:00 server-11 firewalld 60307 - - System reboot required
+<74>1 2025-10-29T09:40:30.000+00:00 server-17 firewalld 6568 - - Failed password for invalid user user4 from 188.132.70.68 port 56319 ssh2
+<36>1 2025-10-29T09:40:48.000+00:00 server-20 nginx 1943 - - Accepted publickey for user10 from 87.81.17.124 port 16029 ssh2: RSA SHA256:abc123def456
+<11>1 2025-10-29T09:41:06.000+00:00 server-13 systemd 43215 - - User user7 logged out
+<27>1 2025-10-29T09:41:24.000+00:00 server-08 firewalld 5264 - - Configuration file reloaded
+<44>1 2025-10-29T09:41:42.000+00:00 server-07 cron 20639 - - Configuration file reloaded
+<14>1 2025-10-29T09:42:00.000+00:00 server-05 named 61088 - - Failed password for invalid user user9 from 15.179.223.220 port 34405 ssh2
+<79>1 2025-10-29T09:42:18.000+00:00 server-06 kernel 29918 - - Firewall rule added: ACCEPT from 36.92.100.155
+<15>1 2025-10-29T09:42:36.000+00:00 server-15 firewalld 50536 - - Starting HTTP server on port 17612
+<65>1 2025-10-29T09:42:54.000+00:00 server-07 named 25569 - - User user5 logged out
+<74>1 2025-10-29T09:43:12.000+00:00 server-15 named 18101 - - Disk usage on /dev/sda1 is at 68%
+<36>1 2025-10-29T09:43:30.000+00:00 server-17 sshd 14125 - - ERROR: Failed to connect to database
+<36>1 2025-10-29T09:43:48.000+00:00 server-03 firewalld 27376 - - Accepted publickey for user10 from 54.87.240.228 port 8026 ssh2: RSA SHA256:abc123def456
+<29>1 2025-10-29T09:44:06.000+00:00 server-17 kernel 56946 - - Service redis started successfully
+<35>1 2025-10-29T09:44:24.000+00:00 server-14 httpd 49501 - - Starting HTTP server on port 47781
+<55>1 2025-10-29T09:44:42.000+00:00 server-09 cron 32035 - - Backup completed successfully
+<50>1 2025-10-29T09:45:00.000+00:00 server-17 sshd 55303 - - Memory usage critical: 92% used
+<65>1 2025-10-29T09:45:18.000+00:00 server-05 httpd 15764 - - Failed password for invalid user user7 from 116.108.116.87 port 19806 ssh2
+<53>1 2025-10-29T09:45:36.000+00:00 server-19 kernel 63994 - - Firewall rule added: ACCEPT from 200.18.19.10
+<0>1 2025-10-29T09:45:54.000+00:00 server-03 sshd 27701 - - System reboot required
+<12>1 2025-10-29T09:46:12.000+00:00 server-11 named 53618 - - Service postgresql started successfully
+<5>1 2025-10-29T09:46:30.000+00:00 server-03 sshd 9884 - - System reboot required
+<60>1 2025-10-29T09:46:48.000+00:00 server-19 httpd 4135 - - Configuration file reloaded
+<48>1 2025-10-29T09:47:06.000+00:00 server-01 firewalld 43032 - - Connection from 200.191.59.29:42281 accepted
+<30>1 2025-10-29T09:47:24.000+00:00 server-13 postfix 17731 - - User user3 logged out
+<57>1 2025-10-29T09:47:42.000+00:00 server-14 sudo 44941 - - Memory usage critical: 86% used
+<51>1 2025-10-29T09:48:00.000+00:00 server-11 systemd 25829 - - Backup completed successfully
+<68>1 2025-10-29T09:48:18.000+00:00 server-09 httpd 54691 - - Accepted publickey for user7 from 83.241.255.184 port 23134 ssh2: RSA SHA256:abc123def456
+<32>1 2025-10-29T09:48:36.000+00:00 server-07 named 17535 - - Configuration file reloaded
+<46>1 2025-10-29T09:48:54.000+00:00 server-11 sudo 27390 - - Backup completed successfully
+<44>1 2025-10-29T09:49:12.000+00:00 server-19 firewalld 42408 - - Disk usage on /dev/sda1 is at 69%
+<52>1 2025-10-29T09:49:30.000+00:00 server-13 systemd 11657 - - Service httpd started successfully
+<2>1 2025-10-29T09:49:48.000+00:00 server-17 kernel 16734 - - pam_unix(sshd:session): session opened for user user3 by (uid=0)
+<4>1 2025-10-29T09:50:06.000+00:00 server-13 systemd 18982 - - Failed password for invalid user user8 from 28.235.53.235 port 38196 ssh2
+<10>1 2025-10-29T09:50:24.000+00:00 server-05 httpd 37475 - - Configuration file reloaded
+<21>1 2025-10-29T09:50:42.000+00:00 server-01 systemd 63990 - - Configuration file reloaded
+<34>1 2025-10-29T09:51:00.000+00:00 server-04 systemd 32311 - - Memory usage critical: 75% used
+<8>1 2025-10-29T09:51:18.000+00:00 server-16 named 23627 - - Memory usage critical: 64% used
+<77>1 2025-10-29T09:51:36.000+00:00 server-01 httpd 39620 - - Accepted publickey for user7 from 133.125.66.175 port 20895 ssh2: RSA SHA256:abc123def456
+<36>1 2025-10-29T09:51:54.000+00:00 server-16 httpd 42509 - - User user3 logged out
+<41>1 2025-10-29T09:52:12.000+00:00 server-02 named 37464 - - Connection from 25.230.183.52:2272 accepted
+<10>1 2025-10-29T09:52:30.000+00:00 server-05 named 36974 - - Starting HTTP server on port 52719
+<51>1 2025-10-29T09:52:48.000+00:00 server-11 sudo 4229 - - User user4 logged out
+<46>1 2025-10-29T09:53:06.000+00:00 server-08 systemd 11712 - - Firewall rule added: ACCEPT from 170.93.179.65
+<78>1 2025-10-29T09:53:24.000+00:00 server-08 cron 2537 - - Accepted publickey for user10 from 7.202.226.49 port 57002 ssh2: RSA SHA256:abc123def456
+<31>1 2025-10-29T09:53:42.000+00:00 server-15 nginx 40137 - - WARNING: Potential security breach detected from 128.112.27.238
+<22>1 2025-10-29T09:54:00.000+00:00 server-16 sudo 41838 - - Accepted publickey for user8 from 146.3.120.31 port 1432 ssh2: RSA SHA256:abc123def456
+<23>1 2025-10-29T09:54:18.000+00:00 server-18 nginx 9947 - - WARNING: Potential security breach detected from 61.31.91.122
+<30>1 2025-10-29T09:54:36.000+00:00 server-14 nginx 4503 - - Accepted publickey for user5 from 61.110.191.199 port 35695 ssh2: RSA SHA256:abc123def456
+<31>1 2025-10-29T09:54:54.000+00:00 server-20 httpd 50806 - - Disk usage on /dev/sda1 is at 81%
+<73>1 2025-10-29T09:55:12.000+00:00 server-16 named 41904 - - Configuration file reloaded
+<30>1 2025-10-29T09:55:30.000+00:00 server-10 systemd 26311 - - ERROR: Failed to connect to database
+<63>1 2025-10-29T09:55:48.000+00:00 server-06 systemd 47735 - - Accepted publickey for user7 from 132.244.47.110 port 17753 ssh2: RSA SHA256:abc123def456
+<69>1 2025-10-29T09:56:06.000+00:00 server-17 httpd 20662 - - Configuration file reloaded
+<23>1 2025-10-29T09:56:24.000+00:00 server-17 firewalld 21580 - - WARNING: Potential security breach detected from 51.231.142.72
+<25>1 2025-10-29T09:56:42.000+00:00 server-12 cron 56301 - - Service sshd started successfully
+<13>1 2025-10-29T09:57:00.000+00:00 server-09 httpd 30409 - - Failed password for invalid user user9 from 191.111.237.217 port 26908 ssh2
+<5>1 2025-10-29T09:57:18.000+00:00 server-18 kernel 24300 - - Firewall rule added: ACCEPT from 18.89.25.164
+<70>1 2025-10-29T09:57:36.000+00:00 server-17 postfix 5113 - - pam_unix(sshd:session): session opened for user user9 by (uid=0)
+<31>1 2025-10-29T09:57:54.000+00:00 server-18 sshd 8187 - - Configuration file reloaded
+<68>1 2025-10-29T09:58:12.000+00:00 server-05 firewalld 17167 - - Accepted publickey for user7 from 104.74.98.236 port 52028 ssh2: RSA SHA256:abc123def456
+<62>1 2025-10-29T09:58:30.000+00:00 server-04 cron 19073 - - Service mysql started successfully
+<23>1 2025-10-29T09:58:48.000+00:00 server-06 systemd 62120 - - Service redis started successfully
+<63>1 2025-10-29T09:59:06.000+00:00 server-05 firewalld 61074 - - Configuration file reloaded
+<67>1 2025-10-29T09:59:24.000+00:00 server-08 httpd 33426 - - pam_unix(sshd:session): session opened for user user7 by (uid=0)
+<62>1 2025-10-29T09:59:42.000+00:00 server-10 named 23147 - - Firewall rule added: ACCEPT from 74.212.202.87
+<59>1 2025-10-29T10:00:00.000+00:00 server-09 sshd 13427 - - User user2 logged out
+<62>1 2025-10-29T10:00:18.000+00:00 server-06 sshd 30183 - - Configuration file reloaded
+<39>1 2025-10-29T10:00:36.000+00:00 server-20 kernel 50116 - - pam_unix(sshd:session): session opened for user user10 by (uid=0)
+<73>1 2025-10-29T10:00:54.000+00:00 server-10 httpd 7910 - - Backup completed successfully
+<46>1 2025-10-29T10:01:12.000+00:00 server-03 sudo 18112 - - ERROR: Failed to connect to database
+<25>1 2025-10-29T10:01:30.000+00:00 server-03 sshd 57993 - - pam_unix(sshd:session): session opened for user user9 by (uid=0)
+<38>1 2025-10-29T10:01:48.000+00:00 server-01 firewalld 21784 - - Firewall rule added: ACCEPT from 25.208.43.55
+<59>1 2025-10-29T10:02:06.000+00:00 server-01 nginx 12178 - - Service mysql started successfully
+<47>1 2025-10-29T10:02:24.000+00:00 server-18 kernel 8976 - - Disk usage on /dev/sda1 is at 81%
+<52>1 2025-10-29T10:02:42.000+00:00 server-03 sshd 62977 - - Firewall rule added: ACCEPT from 133.201.232.181
+<14>1 2025-10-29T10:03:00.000+00:00 server-02 nginx 11985 - - System reboot required
+<9>1 2025-10-29T10:03:18.000+00:00 server-01 nginx 55898 - - ERROR: Failed to connect to database
+<65>1 2025-10-29T10:03:36.000+00:00 server-08 nginx 52659 - - Configuration file reloaded
+<42>1 2025-10-29T10:03:54.000+00:00 server-12 kernel 17690 - - Configuration file reloaded
+<54>1 2025-10-29T10:04:12.000+00:00 server-13 systemd 61834 - - User user4 logged out
+<76>1 2025-10-29T10:04:30.000+00:00 server-04 systemd 65140 - - Service httpd started successfully
+<66>1 2025-10-29T10:04:48.000+00:00 server-06 named 14814 - - Firewall rule added: ACCEPT from 25.185.42.179
+<72>1 2025-10-29T10:05:06.000+00:00 server-02 firewalld 22433 - - Backup completed successfully
+<2>1 2025-10-29T10:05:24.000+00:00 server-07 systemd 9920 - - System reboot required
+<34>1 2025-10-29T10:05:42.000+00:00 server-15 systemd 26779 - - Configuration file reloaded
+<64>1 2025-10-29T10:06:00.000+00:00 server-19 cron 7464 - - Failed password for invalid user user6 from 41.30.74.73 port 26708 ssh2
+<10>1 2025-10-29T10:06:18.000+00:00 server-15 named 2621 - - Configuration file reloaded
+<40>1 2025-10-29T10:06:36.000+00:00 server-20 httpd 10089 - - User user10 logged out
+<72>1 2025-10-29T10:06:54.000+00:00 server-15 sshd 11244 - - Configuration file reloaded
+<4>1 2025-10-29T10:07:12.000+00:00 server-16 systemd 24834 - - Disk usage on /dev/sda1 is at 90%
+<44>1 2025-10-29T10:07:30.000+00:00 server-07 sudo 51494 - - Failed password for invalid user user9 from 155.130.118.158 port 57535 ssh2
+<30>1 2025-10-29T10:07:48.000+00:00 server-13 postfix 36202 - - Firewall rule added: ACCEPT from 42.235.219.120
+<78>1 2025-10-29T10:08:06.000+00:00 server-12 postfix 32149 - - WARNING: Potential security breach detected from 34.93.64.189
+<5>1 2025-10-29T10:08:24.000+00:00 server-09 kernel 7689 - - pam_unix(sshd:session): session opened for user user9 by (uid=0)
+<4>1 2025-10-29T10:08:42.000+00:00 server-01 kernel 43975 - - User user6 logged out
+<70>1 2025-10-29T10:09:00.000+00:00 server-12 sshd 44591 - - Accepted publickey for user8 from 45.54.46.152 port 27588 ssh2: RSA SHA256:abc123def456
+<45>1 2025-10-29T10:09:18.000+00:00 server-04 named 2340 - - Service sshd started successfully
+<57>1 2025-10-29T10:09:36.000+00:00 server-20 named 12192 - - Service postgresql started successfully
+<19>1 2025-10-29T10:09:54.000+00:00 server-03 systemd 63797 - - Failed password for invalid user user9 from 3.71.42.8 port 45655 ssh2
+<57>1 2025-10-29T10:10:12.000+00:00 server-04 cron 34395 - - System reboot required
+<61>1 2025-10-29T10:10:30.000+00:00 server-14 named 20607 - - Starting HTTP server on port 18704
+<65>1 2025-10-29T10:10:48.000+00:00 server-12 nginx 59868 - - pam_unix(sshd:session): session opened for user user7 by (uid=0)
+<73>1 2025-10-29T10:11:06.000+00:00 server-13 firewalld 36537 - - Disk usage on /dev/sda1 is at 63%
+<8>1 2025-10-29T10:11:24.000+00:00 server-07 cron 44075 - - Connection from 170.100.159.225:44047 accepted
+<8>1 2025-10-29T10:11:42.000+00:00 server-14 firewalld 1367 - - Configuration file reloaded
+<42>1 2025-10-29T10:12:00.000+00:00 server-10 httpd 24289 - - Firewall rule added: ACCEPT from 202.113.24.163
+<30>1 2025-10-29T10:12:18.000+00:00 server-16 httpd 18438 - - Starting HTTP server on port 54024
+<38>1 2025-10-29T10:12:36.000+00:00 server-10 named 24990 - - pam_unix(sshd:session): session opened for user user9 by (uid=0)
+<8>1 2025-10-29T10:12:54.000+00:00 server-15 httpd 34969 - - ERROR: Failed to connect to database
+<51>1 2025-10-29T10:13:12.000+00:00 server-15 cron 27399 - - User user6 logged out
+<39>1 2025-10-29T10:13:30.000+00:00 server-12 named 22802 - - Backup completed successfully
+<36>1 2025-10-29T10:13:48.000+00:00 server-19 httpd 62309 - - Disk usage on /dev/sda1 is at 83%
+<26>1 2025-10-29T10:14:06.000+00:00 server-09 postfix 63003 - - Failed password for invalid user user8 from 23.202.194.136 port 45177 ssh2
+<37>1 2025-10-29T10:14:24.000+00:00 server-01 kernel 61860 - - Accepted publickey for user5 from 70.197.65.105 port 15123 ssh2: RSA SHA256:abc123def456
+<37>1 2025-10-29T10:14:42.000+00:00 server-15 firewalld 5635 - - Failed password for invalid user user9 from 152.171.238.231 port 29528 ssh2
+<54>1 2025-10-29T10:15:00.000+00:00 server-09 named 20964 - - ERROR: Failed to connect to database
+<34>1 2025-10-29T10:15:18.000+00:00 server-06 nginx 54011 - - Disk usage on /dev/sda1 is at 90%
+<26>1 2025-10-29T10:15:36.000+00:00 server-16 systemd 41163 - - Firewall rule added: ACCEPT from 162.171.102.40
+<36>1 2025-10-29T10:15:54.000+00:00 server-12 nginx 3552 - - Firewall rule added: ACCEPT from 15.70.102.84
+<59>1 2025-10-29T10:16:12.000+00:00 server-01 systemd 25431 - - Backup completed successfully
+<43>1 2025-10-29T10:16:30.000+00:00 server-04 httpd 46392 - - System reboot required
+<37>1 2025-10-29T10:16:48.000+00:00 server-10 cron 40296 - - User user8 logged out
+<43>1 2025-10-29T10:17:06.000+00:00 server-14 systemd 27892 - - pam_unix(sshd:session): session opened for user user9 by (uid=0)
+<25>1 2025-10-29T10:17:24.000+00:00 server-18 postfix 37497 - - Backup completed successfully
+<9>1 2025-10-29T10:17:42.000+00:00 server-04 kernel 31076 - - Failed password for invalid user user3 from 213.252.220.91 port 33790 ssh2
+<67>1 2025-10-29T10:18:00.000+00:00 server-07 named 49013 - - System reboot required
+<39>1 2025-10-29T10:18:18.000+00:00 server-08 kernel 42918 - - WARNING: Potential security breach detected from 154.85.99.250
+<24>1 2025-10-29T10:18:36.000+00:00 server-08 firewalld 51447 - - System reboot required
+<33>1 2025-10-29T10:18:54.000+00:00 server-03 httpd 30980 - - WARNING: Potential security breach detected from 167.221.71.152
+<55>1 2025-10-29T10:19:12.000+00:00 server-18 httpd 21708 - - Connection from 42.15.73.219:22401 accepted
+<73>1 2025-10-29T10:19:30.000+00:00 server-17 postfix 12711 - - Firewall rule added: ACCEPT from 147.66.194.132
+<64>1 2025-10-29T10:19:48.000+00:00 server-14 sshd 43356 - - Backup completed successfully
+<5>1 2025-10-29T10:20:06.000+00:00 server-02 systemd 8769 - - User user4 logged out
+<5>1 2025-10-29T10:20:24.000+00:00 server-14 firewalld 53323 - - Connection from 96.247.50.15:21912 accepted
+<59>1 2025-10-29T10:20:42.000+00:00 server-17 sshd 47903 - - Backup completed successfully
+<46>1 2025-10-29T10:21:00.000+00:00 server-02 kernel 62910 - - Memory usage critical: 65% used
+<33>1 2025-10-29T10:21:18.000+00:00 server-10 cron 3695 - - ERROR: Failed to connect to database
+<11>1 2025-10-29T10:21:36.000+00:00 server-08 nginx 50790 - - Starting HTTP server on port 3450
+<29>1 2025-10-29T10:21:54.000+00:00 server-14 postfix 24822 - - Failed password for invalid user user9 from 117.171.31.134 port 18208 ssh2
+<72>1 2025-10-29T10:22:12.000+00:00 server-18 kernel 59481 - - Backup completed successfully
+<11>1 2025-10-29T10:22:30.000+00:00 server-09 postfix 36787 - - Connection from 208.120.151.10:22239 accepted
+<70>1 2025-10-29T10:22:48.000+00:00 server-07 named 27567 - - Starting HTTP server on port 28774
+<30>1 2025-10-29T10:23:06.000+00:00 server-05 kernel 22690 - - Firewall rule added: ACCEPT from 217.108.154.189
+<30>1 2025-10-29T10:23:24.000+00:00 server-01 nginx 47165 - - WARNING: Potential security breach detected from 72.171.168.173
+<21>1 2025-10-29T10:23:42.000+00:00 server-13 nginx 13231 - - Accepted publickey for user8 from 70.28.218.138 port 30796 ssh2: RSA SHA256:abc123def456
+<0>1 2025-10-29T10:24:00.000+00:00 server-19 kernel 3387 - - Configuration file reloaded
+<18>1 2025-10-29T10:24:18.000+00:00 server-18 cron 60996 - - Backup completed successfully
+<0>1 2025-10-29T10:24:36.000+00:00 server-05 sshd 18921 - - Accepted publickey for user2 from 130.31.17.240 port 43874 ssh2: RSA SHA256:abc123def456
+<36>1 2025-10-29T10:24:54.000+00:00 server-12 named 48102 - - User user5 logged out
+<47>1 2025-10-29T10:25:12.000+00:00 server-05 sudo 45048 - - Starting HTTP server on port 60528
+<64>1 2025-10-29T10:25:30.000+00:00 server-18 systemd 14616 - - Memory usage critical: 91% used
+<41>1 2025-10-29T10:25:48.000+00:00 server-14 firewalld 21037 - - System reboot required
+<10>1 2025-10-29T10:26:06.000+00:00 server-19 nginx 16539 - - Failed password for invalid user user4 from 67.160.89.198 port 39459 ssh2
+<60>1 2025-10-29T10:26:24.000+00:00 server-09 nginx 61776 - - Service postgresql started successfully
+<47>1 2025-10-29T10:26:42.000+00:00 server-20 httpd 47598 - - System reboot required
+<1>1 2025-10-29T10:27:00.000+00:00 server-19 named 19971 - - Service redis started successfully
+<66>1 2025-10-29T10:27:18.000+00:00 server-20 sshd 27294 - - Memory usage critical: 79% used
+<13>1 2025-10-29T10:27:36.000+00:00 server-03 sudo 57523 - - Connection from 37.25.124.142:21384 accepted
+<42>1 2025-10-29T10:27:54.000+00:00 server-18 sshd 26252 - - Accepted publickey for user7 from 193.103.29.82 port 21652 ssh2: RSA SHA256:abc123def456
+<68>1 2025-10-29T10:28:12.000+00:00 server-02 sshd 26326 - - Failed password for invalid user user6 from 146.107.47.97 port 38182 ssh2
+<60>1 2025-10-29T10:28:30.000+00:00 server-10 postfix 39072 - - Service postgresql started successfully
+<67>1 2025-10-29T10:28:48.000+00:00 server-05 kernel 4635 - - Failed password for invalid user user6 from 83.9.243.216 port 50199 ssh2
+<16>1 2025-10-29T10:29:06.000+00:00 server-01 nginx 59761 - - Connection from 67.81.131.177:35101 accepted
+<24>1 2025-10-29T10:29:24.000+00:00 server-07 kernel 15364 - - WARNING: Potential security breach detected from 75.189.94.219
+<1>1 2025-10-29T10:29:42.000+00:00 server-05 firewalld 10986 - - System reboot required
+<44>1 2025-10-29T10:30:00.000+00:00 server-04 systemd 33526 - - Starting HTTP server on port 14731
+<1>1 2025-10-29T10:30:18.000+00:00 server-17 kernel 54724 - - pam_unix(sshd:session): session opened for user user2 by (uid=0)
+<64>1 2025-10-29T10:30:36.000+00:00 server-20 kernel 24140 - - System reboot required
+<77>1 2025-10-29T10:30:54.000+00:00 server-16 firewalld 59876 - - Memory usage critical: 77% used
+<0>1 2025-10-29T10:31:12.000+00:00 server-01 sshd 59552 - - Connection from 175.96.163.191:38030 accepted
+<48>1 2025-10-29T10:31:30.000+00:00 server-03 sudo 49884 - - Configuration file reloaded
+<23>1 2025-10-29T10:31:48.000+00:00 server-19 postfix 20270 - - pam_unix(sshd:session): session opened for user user7 by (uid=0)
+<15>1 2025-10-29T10:32:06.000+00:00 server-18 httpd 32614 - - Service httpd started successfully
+<74>1 2025-10-29T10:32:24.000+00:00 server-06 sshd 31785 - - Accepted publickey for user9 from 29.45.142.30 port 64810 ssh2: RSA SHA256:abc123def456
+<21>1 2025-10-29T10:32:42.000+00:00 server-20 httpd 49902 - - Starting HTTP server on port 48480
+<70>1 2025-10-29T10:33:00.000+00:00 server-13 firewalld 60659 - - Accepted publickey for user1 from 220.57.69.104 port 5906 ssh2: RSA SHA256:abc123def456
+<36>1 2025-10-29T10:33:18.000+00:00 server-07 sudo 38516 - - WARNING: Potential security breach detected from 203.61.119.28
+<17>1 2025-10-29T10:33:36.000+00:00 server-02 named 2655 - - User user1 logged out
+<26>1 2025-10-29T10:33:54.000+00:00 server-06 named 13720 - - Starting HTTP server on port 57040
+<2>1 2025-10-29T10:34:12.000+00:00 server-09 systemd 32925 - - Service httpd started successfully
+<55>1 2025-10-29T10:34:30.000+00:00 server-13 systemd 21663 - - Failed password for invalid user user1 from 48.204.17.243 port 29600 ssh2
+<47>1 2025-10-29T10:34:48.000+00:00 server-08 postfix 36329 - - ERROR: Failed to connect to database
+<15>1 2025-10-29T10:35:06.000+00:00 server-07 nginx 6898 - - User user7 logged out
+<15>1 2025-10-29T10:35:24.000+00:00 server-01 httpd 1611 - - Failed password for invalid user user7 from 126.81.43.127 port 32083 ssh2
+<9>1 2025-10-29T10:35:42.000+00:00 server-08 named 62018 - - Backup completed successfully
+<38>1 2025-10-29T10:36:00.000+00:00 server-19 sshd 7929 - - Disk usage on /dev/sda1 is at 70%
+<59>1 2025-10-29T10:36:18.000+00:00 server-01 kernel 12459 - - Failed password for invalid user user7 from 203.172.161.177 port 58838 ssh2
+<68>1 2025-10-29T10:36:36.000+00:00 server-20 cron 4094 - - Memory usage critical: 68% used
+<61>1 2025-10-29T10:36:54.000+00:00 server-16 sudo 23996 - - Service mysql started successfully
+<25>1 2025-10-29T10:37:12.000+00:00 server-19 kernel 48287 - - Accepted publickey for user1 from 62.69.70.104 port 7968 ssh2: RSA SHA256:abc123def456
+<33>1 2025-10-29T10:37:30.000+00:00 server-06 postfix 56627 - - User user8 logged out
+<55>1 2025-10-29T10:37:48.000+00:00 server-10 sudo 4715 - - Service postgresql started successfully
+<14>1 2025-10-29T10:38:06.000+00:00 server-01 named 41331 - - Backup completed successfully
+<20>1 2025-10-29T10:38:24.000+00:00 server-18 sshd 44749 - - Starting HTTP server on port 36888
+<5>1 2025-10-29T10:38:42.000+00:00 server-17 cron 22658 - - Starting HTTP server on port 41425
+<7>1 2025-10-29T10:39:00.000+00:00 server-15 postfix 47813 - - Disk usage on /dev/sda1 is at 50%
+<51>1 2025-10-29T10:39:18.000+00:00 server-20 nginx 19474 - - ERROR: Failed to connect to database
+<29>1 2025-10-29T10:39:36.000+00:00 server-11 kernel 23588 - - Starting HTTP server on port 2115
+<61>1 2025-10-29T10:39:54.000+00:00 server-06 postfix 60596 - - Service mysql started successfully
+<5>1 2025-10-29T10:40:12.000+00:00 server-10 cron 15615 - - Backup completed successfully
+<30>1 2025-10-29T10:40:30.000+00:00 server-15 cron 41443 - - Backup completed successfully
+<39>1 2025-10-29T10:40:48.000+00:00 server-20 systemd 6637 - - Failed password for invalid user user3 from 211.37.92.182 port 22529 ssh2
+<72>1 2025-10-29T10:41:06.000+00:00 server-03 firewalld 38759 - - Backup completed successfully
+<1>1 2025-10-29T10:41:24.000+00:00 server-07 cron 52463 - - Service redis started successfully
+<32>1 2025-10-29T10:41:42.000+00:00 server-17 sudo 48505 - - Disk usage on /dev/sda1 is at 59%
+<22>1 2025-10-29T10:42:00.000+00:00 server-15 firewalld 21874 - - WARNING: Potential security breach detected from 155.188.84.174
+<75>1 2025-10-29T10:42:18.000+00:00 server-10 httpd 45821 - - Firewall rule added: ACCEPT from 115.250.15.49
+<18>1 2025-10-29T10:42:36.000+00:00 server-14 sshd 3280 - - User user3 logged out
+<65>1 2025-10-29T10:42:54.000+00:00 server-09 nginx 60919 - - Firewall rule added: ACCEPT from 101.63.180.128
+<22>1 2025-10-29T10:43:12.000+00:00 server-17 cron 56354 - - Memory usage critical: 85% used
+<77>1 2025-10-29T10:43:30.000+00:00 server-03 cron 41711 - - pam_unix(sshd:session): session opened for user user10 by (uid=0)
+<28>1 2025-10-29T10:43:48.000+00:00 server-14 postfix 14823 - - Configuration file reloaded
+<76>1 2025-10-29T10:44:06.000+00:00 server-11 kernel 61163 - - Firewall rule added: ACCEPT from 67.71.89.128
+<77>1 2025-10-29T10:44:24.000+00:00 server-01 sshd 36006 - - Memory usage critical: 68% used
+<43>1 2025-10-29T10:44:42.000+00:00 server-07 firewalld 7453 - - User user2 logged out
+<77>1 2025-10-29T10:45:00.000+00:00 server-11 httpd 15656 - - WARNING: Potential security breach detected from 146.185.2.70
+<39>1 2025-10-29T10:45:18.000+00:00 server-17 sshd 64136 - - Service httpd started successfully
+<31>1 2025-10-29T10:45:36.000+00:00 server-10 httpd 59752 - - Accepted publickey for user1 from 184.58.91.156 port 49136 ssh2: RSA SHA256:abc123def456
+<23>1 2025-10-29T10:45:54.000+00:00 server-16 nginx 12356 - - Disk usage on /dev/sda1 is at 53%
+<45>1 2025-10-29T10:46:12.000+00:00 server-08 firewalld 18095 - - Service sshd started successfully
+<52>1 2025-10-29T10:46:30.000+00:00 server-18 cron 30935 - - Service postgresql started successfully
+<17>1 2025-10-29T10:46:48.000+00:00 server-15 postfix 19727 - - Starting HTTP server on port 1587
+<66>1 2025-10-29T10:47:06.000+00:00 server-15 named 36969 - - Disk usage on /dev/sda1 is at 56%
+<76>1 2025-10-29T10:47:24.000+00:00 server-18 postfix 59094 - - pam_unix(sshd:session): session opened for user user7 by (uid=0)
+<41>1 2025-10-29T10:47:42.000+00:00 server-03 httpd 24355 - - Connection from 143.68.160.145:18853 accepted
+<65>1 2025-10-29T10:48:00.000+00:00 server-07 kernel 39063 - - pam_unix(sshd:session): session opened for user user8 by (uid=0)
+<1>1 2025-10-29T10:48:18.000+00:00 server-17 systemd 40295 - - Configuration file reloaded
+<22>1 2025-10-29T10:48:36.000+00:00 server-12 postfix 5231 - - Service mysql started successfully
+<33>1 2025-10-29T10:48:54.000+00:00 server-16 cron 29147 - - pam_unix(sshd:session): session opened for user user4 by (uid=0)
+<60>1 2025-10-29T10:49:12.000+00:00 server-02 sudo 53511 - - Failed password for invalid user user3 from 95.25.41.66 port 57849 ssh2
+<44>1 2025-10-29T10:49:30.000+00:00 server-15 sshd 4906 - - Backup completed successfully
+<38>1 2025-10-29T10:49:48.000+00:00 server-13 named 44365 - - Starting HTTP server on port 63132
+<22>1 2025-10-29T10:50:06.000+00:00 server-20 firewalld 43342 - - pam_unix(sshd:session): session opened for user user7 by (uid=0)
+<58>1 2025-10-29T10:50:24.000+00:00 server-04 cron 36022 - - WARNING: Potential security breach detected from 88.105.213.228
+<73>1 2025-10-29T10:50:42.000+00:00 server-09 nginx 30191 - - Starting HTTP server on port 16418
+<40>1 2025-10-29T10:51:00.000+00:00 server-04 httpd 4140 - - Failed password for invalid user user9 from 55.125.240.25 port 15077 ssh2
+<78>1 2025-10-29T10:51:18.000+00:00 server-06 cron 14311 - - Failed password for invalid user user4 from 13.203.73.225 port 27215 ssh2
+<57>1 2025-10-29T10:51:36.000+00:00 server-04 kernel 64004 - - Backup completed successfully
+<7>1 2025-10-29T10:51:54.000+00:00 server-15 firewalld 63347 - - Disk usage on /dev/sda1 is at 91%
+<24>1 2025-10-29T10:52:12.000+00:00 server-10 systemd 8920 - - Accepted publickey for user9 from 68.24.103.166 port 24103 ssh2: RSA SHA256:abc123def456
+<67>1 2025-10-29T10:52:30.000+00:00 server-13 systemd 34318 - - Disk usage on /dev/sda1 is at 86%
+<42>1 2025-10-29T10:52:48.000+00:00 server-20 sudo 46925 - - ERROR: Failed to connect to database
+<32>1 2025-10-29T10:53:06.000+00:00 server-06 kernel 44673 - - System reboot required
+<75>1 2025-10-29T10:53:24.000+00:00 server-16 httpd 22495 - - ERROR: Failed to connect to database
+<40>1 2025-10-29T10:53:42.000+00:00 server-20 firewalld 35598 - - Accepted publickey for user2 from 147.140.17.89 port 26289 ssh2: RSA SHA256:abc123def456
+<66>1 2025-10-29T10:54:00.000+00:00 server-11 nginx 27099 - - Connection from 90.9.95.246:49825 accepted
+<43>1 2025-10-29T10:54:18.000+00:00 server-15 sudo 37737 - - Firewall rule added: ACCEPT from 91.28.192.189
+<12>1 2025-10-29T10:54:36.000+00:00 server-07 nginx 7213 - - Memory usage critical: 59% used
+<75>1 2025-10-29T10:54:54.000+00:00 server-04 httpd 54398 - - Starting HTTP server on port 17714
+<65>1 2025-10-29T10:55:12.000+00:00 server-01 kernel 10220 - - System reboot required
+<74>1 2025-10-29T10:55:30.000+00:00 server-09 sudo 58758 - - Connection from 49.194.243.239:56878 accepted
+<40>1 2025-10-29T10:55:48.000+00:00 server-17 cron 49555 - - Connection from 6.217.7.152:19661 accepted
+<54>1 2025-10-29T10:56:06.000+00:00 server-01 sudo 38648 - - Failed password for invalid user user4 from 78.219.49.188 port 58088 ssh2
+<78>1 2025-10-29T10:56:24.000+00:00 server-10 kernel 23656 - - Service mysql started successfully
+<58>1 2025-10-29T10:56:42.000+00:00 server-20 named 40136 - - Memory usage critical: 75% used
+<11>1 2025-10-29T10:57:00.000+00:00 server-08 firewalld 24724 - - Backup completed successfully
+<27>1 2025-10-29T10:57:18.000+00:00 server-18 sshd 47628 - - Accepted publickey for user6 from 146.35.218.179 port 37925 ssh2: RSA SHA256:abc123def456
+<1>1 2025-10-29T10:57:36.000+00:00 server-13 named 44164 - - Configuration file reloaded
+<29>1 2025-10-29T10:57:54.000+00:00 server-10 systemd 51217 - - Backup completed successfully
+<72>1 2025-10-29T10:58:12.000+00:00 server-15 httpd 42955 - - Configuration file reloaded
+<70>1 2025-10-29T10:58:30.000+00:00 server-09 cron 53682 - - Connection from 107.89.150.232:34864 accepted
+<79>1 2025-10-29T10:58:48.000+00:00 server-09 nginx 21236 - - Backup completed successfully
+<12>1 2025-10-29T10:59:06.000+00:00 server-05 cron 6236 - - Configuration file reloaded
+<47>1 2025-10-29T10:59:24.000+00:00 server-15 sshd 12452 - - Failed password for invalid user user10 from 167.149.83.228 port 9310 ssh2
+<67>1 2025-10-29T10:59:42.000+00:00 server-06 sudo 56609 - - Disk usage on /dev/sda1 is at 86%
+<36>1 2025-10-29T11:00:00.000+00:00 server-14 firewalld 25966 - - WARNING: Potential security breach detected from 168.176.151.143
+<15>1 2025-10-29T11:00:18.000+00:00 server-09 sudo 43604 - - Failed password for invalid user user3 from 155.163.233.206 port 11630 ssh2
+<5>1 2025-10-29T11:00:36.000+00:00 server-07 httpd 35719 - - Failed password for invalid user user10 from 35.126.201.15 port 60541 ssh2
+<68>1 2025-10-29T11:00:54.000+00:00 server-15 httpd 57738 - - Starting HTTP server on port 35334
+<60>1 2025-10-29T11:01:12.000+00:00 server-05 systemd 61468 - - Configuration file reloaded
+<51>1 2025-10-29T11:01:30.000+00:00 server-10 httpd 12011 - - Memory usage critical: 54% used
+<31>1 2025-10-29T11:01:48.000+00:00 server-03 systemd 39994 - - pam_unix(sshd:session): session opened for user user3 by (uid=0)
+<36>1 2025-10-29T11:02:06.000+00:00 server-08 sudo 39749 - - Backup completed successfully
+<31>1 2025-10-29T11:02:24.000+00:00 server-14 systemd 18949 - - Disk usage on /dev/sda1 is at 75%
+<47>1 2025-10-29T11:02:42.000+00:00 server-20 postfix 28988 - - Backup completed successfully
+<7>1 2025-10-29T11:03:00.000+00:00 server-05 nginx 32197 - - Failed password for invalid user user8 from 153.174.245.184 port 3089 ssh2
+<51>1 2025-10-29T11:03:18.000+00:00 server-06 kernel 21686 - - Failed password for invalid user user1 from 61.40.25.51 port 43893 ssh2
+<68>1 2025-10-29T11:03:36.000+00:00 server-14 systemd 50504 - - Service sshd started successfully
+<76>1 2025-10-29T11:03:54.000+00:00 server-07 kernel 1715 - - Connection from 168.235.45.37:28312 accepted
+<36>1 2025-10-29T11:04:12.000+00:00 server-08 named 22951 - - Disk usage on /dev/sda1 is at 75%
+<44>1 2025-10-29T11:04:30.000+00:00 server-17 kernel 14374 - - Disk usage on /dev/sda1 is at 85%
+<71>1 2025-10-29T11:04:48.000+00:00 server-20 httpd 1258 - - WARNING: Potential security breach detected from 181.238.215.169
+<25>1 2025-10-29T11:05:06.000+00:00 server-01 sshd 52783 - - pam_unix(sshd:session): session opened for user user2 by (uid=0)
+<28>1 2025-10-29T11:05:24.000+00:00 server-06 named 7973 - - WARNING: Potential security breach detected from 218.251.84.132
+<61>1 2025-10-29T11:05:42.000+00:00 server-13 named 47970 - - System reboot required
+<24>1 2025-10-29T11:06:00.000+00:00 server-08 sudo 20216 - - Accepted publickey for user2 from 82.67.103.250 port 8348 ssh2: RSA SHA256:abc123def456
+<0>1 2025-10-29T11:06:18.000+00:00 server-18 httpd 27285 - - User user7 logged out
+<44>1 2025-10-29T11:06:36.000+00:00 server-20 postfix 26510 - - System reboot required
+<27>1 2025-10-29T11:06:54.000+00:00 server-03 sudo 62126 - - Backup completed successfully
+<62>1 2025-10-29T11:07:12.000+00:00 server-15 sshd 4309 - - Failed password for invalid user user1 from 111.64.95.2 port 24421 ssh2
+<7>1 2025-10-29T11:07:30.000+00:00 server-18 sudo 21927 - - Accepted publickey for user9 from 171.25.153.20 port 9205 ssh2: RSA SHA256:abc123def456
+<57>1 2025-10-29T11:07:48.000+00:00 server-13 sshd 3392 - - Memory usage critical: 57% used
+<16>1 2025-10-29T11:08:06.000+00:00 server-04 sudo 16874 - - Connection from 25.208.74.203:40249 accepted
+<27>1 2025-10-29T11:08:24.000+00:00 server-06 httpd 13108 - - Configuration file reloaded
+<21>1 2025-10-29T11:08:42.000+00:00 server-18 kernel 44830 - - Configuration file reloaded
+<70>1 2025-10-29T11:09:00.000+00:00 server-17 postfix 21570 - - Configuration file reloaded
+<15>1 2025-10-29T11:09:18.000+00:00 server-19 postfix 48832 - - Service sshd started successfully
+<11>1 2025-10-29T11:09:36.000+00:00 server-08 postfix 27256 - - Disk usage on /dev/sda1 is at 52%
+<11>1 2025-10-29T11:09:54.000+00:00 server-11 httpd 55608 - - Starting HTTP server on port 16928
+<4>1 2025-10-29T11:10:12.000+00:00 server-03 httpd 25500 - - Service httpd started successfully
+<9>1 2025-10-29T11:10:30.000+00:00 server-14 nginx 18263 - - Service mysql started successfully
+<55>1 2025-10-29T11:10:48.000+00:00 server-15 nginx 11843 - - Disk usage on /dev/sda1 is at 50%
+<61>1 2025-10-29T11:11:06.000+00:00 server-18 named 2258 - - Accepted publickey for user2 from 41.151.24.87 port 14483 ssh2: RSA SHA256:abc123def456
+<60>1 2025-10-29T11:11:24.000+00:00 server-12 nginx 23334 - - Connection from 171.4.146.89:28146 accepted
+<62>1 2025-10-29T11:11:42.000+00:00 server-19 httpd 22716 - - Backup completed successfully
+<62>1 2025-10-29T11:12:00.000+00:00 server-19 nginx 48858 - - Backup completed successfully
+<61>1 2025-10-29T11:12:18.000+00:00 server-11 firewalld 38491 - - Memory usage critical: 88% used
+<54>1 2025-10-29T11:12:36.000+00:00 server-11 named 29891 - - ERROR: Failed to connect to database
+<4>1 2025-10-29T11:12:54.000+00:00 server-03 httpd 35195 - - System reboot required
+<71>1 2025-10-29T11:13:12.000+00:00 server-20 systemd 28537 - - Firewall rule added: ACCEPT from 12.75.95.55
+<41>1 2025-10-29T11:13:30.000+00:00 server-08 named 59795 - - Memory usage critical: 78% used
+<57>1 2025-10-29T11:13:48.000+00:00 server-04 sudo 46216 - - WARNING: Potential security breach detected from 5.132.147.50
+<53>1 2025-10-29T11:14:06.000+00:00 server-13 nginx 5600 - - Backup completed successfully
+<34>1 2025-10-29T11:14:24.000+00:00 server-14 systemd 40925 - - Configuration file reloaded
+<42>1 2025-10-29T11:14:42.000+00:00 server-11 nginx 28197 - - Configuration file reloaded
+<9>1 2025-10-29T11:15:00.000+00:00 server-06 sshd 58668 - - System reboot required
+<29>1 2025-10-29T11:15:18.000+00:00 server-15 systemd 5131 - - System reboot required
+<60>1 2025-10-29T11:15:36.000+00:00 server-10 nginx 19593 - - Memory usage critical: 80% used
+<16>1 2025-10-29T11:15:54.000+00:00 server-01 named 29666 - - Configuration file reloaded
+<11>1 2025-10-29T11:16:12.000+00:00 server-11 httpd 45586 - - Accepted publickey for user6 from 143.37.155.27 port 5362 ssh2: RSA SHA256:abc123def456
+<77>1 2025-10-29T11:16:30.000+00:00 server-08 named 21341 - - pam_unix(sshd:session): session opened for user user1 by (uid=0)
+<27>1 2025-10-29T11:16:48.000+00:00 server-18 firewalld 49485 - - Configuration file reloaded
+<46>1 2025-10-29T11:17:06.000+00:00 server-02 sshd 42519 - - Service redis started successfully
+<2>1 2025-10-29T11:17:24.000+00:00 server-13 sudo 12593 - - System reboot required
+<30>1 2025-10-29T11:17:42.000+00:00 server-12 systemd 44538 - - Firewall rule added: ACCEPT from 47.240.68.197
+<3>1 2025-10-29T11:18:00.000+00:00 server-11 firewalld 15908 - - pam_unix(sshd:session): session opened for user user10 by (uid=0)
+<11>1 2025-10-29T11:18:18.000+00:00 server-06 postfix 11437 - - Disk usage on /dev/sda1 is at 59%
+<4>1 2025-10-29T11:18:36.000+00:00 server-09 kernel 30909 - - Connection from 113.121.23.99:47275 accepted
+<56>1 2025-10-29T11:18:54.000+00:00 server-04 postfix 6887 - - Connection from 208.59.185.244:11147 accepted
+<77>1 2025-10-29T11:19:12.000+00:00 server-10 cron 62890 - - Accepted publickey for user2 from 132.140.21.111 port 13193 ssh2: RSA SHA256:abc123def456
+<68>1 2025-10-29T11:19:30.000+00:00 server-05 firewalld 31877 - - Service redis started successfully
+<4>1 2025-10-29T11:19:48.000+00:00 server-15 httpd 44884 - - Backup completed successfully
+<9>1 2025-10-29T11:20:06.000+00:00 server-12 httpd 18418 - - Configuration file reloaded
+<69>1 2025-10-29T11:20:24.000+00:00 server-04 sudo 24923 - - Firewall rule added: ACCEPT from 41.251.62.80
+<24>1 2025-10-29T11:20:42.000+00:00 server-14 sudo 57488 - - Backup completed successfully
+<34>1 2025-10-29T11:21:00.000+00:00 server-10 firewalld 27829 - - Configuration file reloaded
+<60>1 2025-10-29T11:21:18.000+00:00 server-09 cron 9468 - - Configuration file reloaded
+<6>1 2025-10-29T11:21:36.000+00:00 server-16 cron 44630 - - Accepted publickey for user2 from 73.124.179.130 port 53948 ssh2: RSA SHA256:abc123def456
+<61>1 2025-10-29T11:21:54.000+00:00 server-14 firewalld 61854 - - Backup completed successfully
+<34>1 2025-10-29T11:22:12.000+00:00 server-06 sudo 51484 - - User user8 logged out
+<56>1 2025-10-29T11:22:30.000+00:00 server-17 kernel 23779 - - User user7 logged out
+<18>1 2025-10-29T11:22:48.000+00:00 server-15 named 10517 - - Disk usage on /dev/sda1 is at 89%
+<4>1 2025-10-29T11:23:06.000+00:00 server-08 httpd 34184 - - System reboot required
+<55>1 2025-10-29T11:23:24.000+00:00 server-11 postfix 23857 - - Memory usage critical: 55% used
+<31>1 2025-10-29T11:23:42.000+00:00 server-11 systemd 58975 - - pam_unix(sshd:session): session opened for user user3 by (uid=0)
+<52>1 2025-10-29T11:24:00.000+00:00 server-09 named 6645 - - Connection from 3.173.100.124:32240 accepted
+<37>1 2025-10-29T11:24:18.000+00:00 server-13 httpd 37472 - - Accepted publickey for user9 from 138.55.113.172 port 38202 ssh2: RSA SHA256:abc123def456
+<69>1 2025-10-29T11:24:36.000+00:00 server-08 sshd 46753 - - WARNING: Potential security breach detected from 19.255.3.34
+<61>1 2025-10-29T11:24:54.000+00:00 server-17 httpd 33393 - - User user6 logged out
+<31>1 2025-10-29T11:25:12.000+00:00 server-10 kernel 30903 - - System reboot required
+<9>1 2025-10-29T11:25:30.000+00:00 server-16 postfix 35084 - - Configuration file reloaded
+<27>1 2025-10-29T11:25:48.000+00:00 server-11 nginx 48087 - - Disk usage on /dev/sda1 is at 73%
+<65>1 2025-10-29T11:26:06.000+00:00 server-01 kernel 58058 - - Starting HTTP server on port 27491
+<22>1 2025-10-29T11:26:24.000+00:00 server-12 nginx 61063 - - WARNING: Potential security breach detected from 94.86.94.228
+<51>1 2025-10-29T11:26:42.000+00:00 server-11 sudo 21928 - - Configuration file reloaded
+<35>1 2025-10-29T11:27:00.000+00:00 server-08 cron 4487 - - Failed password for invalid user user2 from 159.206.109.236 port 57761 ssh2
+<64>1 2025-10-29T11:27:18.000+00:00 server-03 systemd 55725 - - System reboot required
+<19>1 2025-10-29T11:27:36.000+00:00 server-02 nginx 13550 - - Connection from 174.113.36.20:2952 accepted
+<20>1 2025-10-29T11:27:54.000+00:00 server-10 firewalld 7819 - - Backup completed successfully
+<40>1 2025-10-29T11:28:12.000+00:00 server-15 sshd 27658 - - User user3 logged out
+<11>1 2025-10-29T11:28:30.000+00:00 server-16 kernel 21672 - - Service postgresql started successfully
+<11>1 2025-10-29T11:28:48.000+00:00 server-09 firewalld 23651 - - Firewall rule added: ACCEPT from 140.122.253.86
+<9>1 2025-10-29T11:29:06.000+00:00 server-19 cron 18787 - - Connection from 35.237.179.26:53007 accepted
+<43>1 2025-10-29T11:29:24.000+00:00 server-01 sshd 59932 - - Memory usage critical: 67% used
+<23>1 2025-10-29T11:29:42.000+00:00 server-16 sshd 7650 - - Starting HTTP server on port 39228
+<28>1 2025-10-29T11:30:00.000+00:00 server-15 cron 56470 - - Accepted publickey for user9 from 96.174.123.58 port 48327 ssh2: RSA SHA256:abc123def456
+<7>1 2025-10-29T11:30:18.000+00:00 server-16 sshd 44322 - - Starting HTTP server on port 53968
+<78>1 2025-10-29T11:30:36.000+00:00 server-18 systemd 14475 - - Firewall rule added: ACCEPT from 30.200.134.93
+<37>1 2025-10-29T11:30:54.000+00:00 server-03 nginx 43518 - - Disk usage on /dev/sda1 is at 67%
+<43>1 2025-10-29T11:31:12.000+00:00 server-02 sshd 46724 - - Firewall rule added: ACCEPT from 121.205.188.26
+<14>1 2025-10-29T11:31:30.000+00:00 server-05 cron 61440 - - Connection from 164.244.241.110:8838 accepted
+<61>1 2025-10-29T11:31:48.000+00:00 server-08 cron 35585 - - Backup completed successfully
+<50>1 2025-10-29T11:32:06.000+00:00 server-04 systemd 16056 - - Service redis started successfully
+<70>1 2025-10-29T11:32:24.000+00:00 server-19 named 42260 - - Configuration file reloaded
+<61>1 2025-10-29T11:32:42.000+00:00 server-14 nginx 12104 - - Firewall rule added: ACCEPT from 57.55.13.51
+<22>1 2025-10-29T11:33:00.000+00:00 server-15 nginx 16602 - - Failed password for invalid user user7 from 126.203.78.5 port 38529 ssh2
+<13>1 2025-10-29T11:33:18.000+00:00 server-15 postfix 13974 - - ERROR: Failed to connect to database
+<44>1 2025-10-29T11:33:36.000+00:00 server-07 postfix 58606 - - Firewall rule added: ACCEPT from 168.15.127.62
+<33>1 2025-10-29T11:33:54.000+00:00 server-02 sshd 9195 - - Accepted publickey for user1 from 209.99.118.48 port 41369 ssh2: RSA SHA256:abc123def456
+<77>1 2025-10-29T11:34:12.000+00:00 server-10 sudo 55034 - - ERROR: Failed to connect to database
+<76>1 2025-10-29T11:34:30.000+00:00 server-07 firewalld 51633 - - ERROR: Failed to connect to database
+<41>1 2025-10-29T11:34:48.000+00:00 server-08 named 44503 - - Accepted publickey for user2 from 90.43.92.138 port 65243 ssh2: RSA SHA256:abc123def456
+<70>1 2025-10-29T11:35:06.000+00:00 server-17 sshd 6001 - - Service redis started successfully
+<43>1 2025-10-29T11:35:24.000+00:00 server-02 sudo 30850 - - Connection from 177.145.254.153:53269 accepted
+<73>1 2025-10-29T11:35:42.000+00:00 server-19 postfix 10005 - - Firewall rule added: ACCEPT from 114.165.19.250
+<52>1 2025-10-29T11:36:00.000+00:00 server-01 cron 62390 - - Memory usage critical: 61% used
+<66>1 2025-10-29T11:36:18.000+00:00 server-03 postfix 6526 - - User user5 logged out
+<48>1 2025-10-29T11:36:36.000+00:00 server-06 named 38627 - - Disk usage on /dev/sda1 is at 76%
+<27>1 2025-10-29T11:36:54.000+00:00 server-04 postfix 38062 - - Failed password for invalid user user3 from 34.242.173.189 port 2329 ssh2
+<1>1 2025-10-29T11:37:12.000+00:00 server-19 postfix 1295 - - Firewall rule added: ACCEPT from 189.75.183.49
+<44>1 2025-10-29T11:37:30.000+00:00 server-10 named 63443 - - Configuration file reloaded
+<70>1 2025-10-29T11:37:48.000+00:00 server-05 sudo 31687 - - Failed password for invalid user user2 from 129.237.228.254 port 22107 ssh2
+<47>1 2025-10-29T11:38:06.000+00:00 server-05 httpd 65436 - - User user5 logged out
+<79>1 2025-10-29T11:38:24.000+00:00 server-10 httpd 25012 - - Firewall rule added: ACCEPT from 29.197.68.81
+<13>1 2025-10-29T11:38:42.000+00:00 server-03 systemd 16995 - - Connection from 8.31.78.228:29880 accepted
+<38>1 2025-10-29T11:39:00.000+00:00 server-17 cron 6034 - - User user6 logged out
+<73>1 2025-10-29T11:39:18.000+00:00 server-19 nginx 65132 - - pam_unix(sshd:session): session opened for user user6 by (uid=0)
+<76>1 2025-10-29T11:39:36.000+00:00 server-15 cron 27413 - - Connection from 160.45.30.80:25485 accepted
+<5>1 2025-10-29T11:39:54.000+00:00 server-11 kernel 63400 - - WARNING: Potential security breach detected from 78.17.88.96
+<41>1 2025-10-29T11:40:12.000+00:00 server-05 sudo 60757 - - System reboot required
+<25>1 2025-10-29T11:40:30.000+00:00 server-16 systemd 53394 - - ERROR: Failed to connect to database
+<6>1 2025-10-29T11:40:48.000+00:00 server-03 firewalld 9085 - - Configuration file reloaded
+<35>1 2025-10-29T11:41:06.000+00:00 server-01 systemd 11611 - - Memory usage critical: 63% used
+<79>1 2025-10-29T11:41:24.000+00:00 server-19 cron 12123 - - WARNING: Potential security breach detected from 216.119.3.151
+<69>1 2025-10-29T11:41:42.000+00:00 server-01 kernel 50657 - - Memory usage critical: 81% used
+<12>1 2025-10-29T11:42:00.000+00:00 server-16 systemd 38052 - - User user7 logged out
+<13>1 2025-10-29T11:42:18.000+00:00 server-06 kernel 5285 - - pam_unix(sshd:session): session opened for user user4 by (uid=0)
+<62>1 2025-10-29T11:42:36.000+00:00 server-08 httpd 11009 - - Firewall rule added: ACCEPT from 51.97.117.28
+<5>1 2025-10-29T11:42:54.000+00:00 server-09 systemd 64281 - - Connection from 216.2.235.97:8133 accepted
+<34>1 2025-10-29T11:43:12.000+00:00 server-12 sudo 62496 - - ERROR: Failed to connect to database
+<53>1 2025-10-29T11:43:30.000+00:00 server-01 kernel 34507 - - ERROR: Failed to connect to database
+<16>1 2025-10-29T11:43:48.000+00:00 server-11 firewalld 47916 - - Backup completed successfully
+<52>1 2025-10-29T11:44:06.000+00:00 server-04 systemd 57373 - - Configuration file reloaded
+<9>1 2025-10-29T11:44:24.000+00:00 server-20 sshd 12894 - - Configuration file reloaded
+<17>1 2025-10-29T11:44:42.000+00:00 server-20 postfix 57654 - - Connection from 111.243.35.69:42760 accepted
+<55>1 2025-10-29T11:45:00.000+00:00 server-04 nginx 4688 - - System reboot required
+<34>1 2025-10-29T11:45:18.000+00:00 server-07 nginx 32796 - - Accepted publickey for user2 from 124.228.248.80 port 34267 ssh2: RSA SHA256:abc123def456
+<71>1 2025-10-29T11:45:36.000+00:00 server-16 httpd 19430 - - Failed password for invalid user user6 from 110.51.223.32 port 41698 ssh2
+<66>1 2025-10-29T11:45:54.000+00:00 server-18 httpd 33964 - - pam_unix(sshd:session): session opened for user user3 by (uid=0)
+<19>1 2025-10-29T11:46:12.000+00:00 server-07 nginx 50560 - - System reboot required
+<17>1 2025-10-29T11:46:30.000+00:00 server-18 httpd 22494 - - Memory usage critical: 77% used
+<10>1 2025-10-29T11:46:48.000+00:00 server-05 cron 13135 - - WARNING: Potential security breach detected from 7.97.28.153
+<26>1 2025-10-29T11:47:06.000+00:00 server-19 firewalld 32173 - - Firewall rule added: ACCEPT from 193.130.165.21
+<46>1 2025-10-29T11:47:24.000+00:00 server-17 named 15026 - - User user1 logged out
+<72>1 2025-10-29T11:47:42.000+00:00 server-09 cron 43010 - - User user1 logged out
+<43>1 2025-10-29T11:48:00.000+00:00 server-15 systemd 2933 - - Starting HTTP server on port 52641
+<13>1 2025-10-29T11:48:18.000+00:00 server-12 httpd 1121 - - ERROR: Failed to connect to database
+<60>1 2025-10-29T11:48:36.000+00:00 server-12 httpd 55948 - - Memory usage critical: 93% used
+<46>1 2025-10-29T11:48:54.000+00:00 server-07 nginx 14378 - - System reboot required
+<78>1 2025-10-29T11:49:12.000+00:00 server-04 cron 47582 - - WARNING: Potential security breach detected from 98.226.128.54
+<19>1 2025-10-29T11:49:30.000+00:00 server-18 kernel 8404 - - pam_unix(sshd:session): session opened for user user7 by (uid=0)
+<4>1 2025-10-29T11:49:48.000+00:00 server-07 postfix 15521 - - Memory usage critical: 92% used
+<71>1 2025-10-29T11:50:06.000+00:00 server-11 nginx 36522 - - Firewall rule added: ACCEPT from 115.144.92.8
+<28>1 2025-10-29T11:50:24.000+00:00 server-20 firewalld 13351 - - Firewall rule added: ACCEPT from 27.177.0.90
+<36>1 2025-10-29T11:50:42.000+00:00 server-16 httpd 6718 - - Connection from 1.78.189.153:19580 accepted
+<2>1 2025-10-29T11:51:00.000+00:00 server-17 kernel 47112 - - Disk usage on /dev/sda1 is at 83%
+<76>1 2025-10-29T11:51:18.000+00:00 server-01 sshd 34026 - - Memory usage critical: 83% used
+<3>1 2025-10-29T11:51:36.000+00:00 server-02 firewalld 10661 - - Service sshd started successfully
+<79>1 2025-10-29T11:51:54.000+00:00 server-04 sudo 28252 - - Backup completed successfully
+<46>1 2025-10-29T11:52:12.000+00:00 server-18 kernel 41194 - - User user6 logged out
+<11>1 2025-10-29T11:52:30.000+00:00 server-17 sshd 6372 - - Memory usage critical: 70% used
+<53>1 2025-10-29T11:52:48.000+00:00 server-11 httpd 36458 - - Service postgresql started successfully
+<50>1 2025-10-29T11:53:06.000+00:00 server-07 firewalld 10186 - - Firewall rule added: ACCEPT from 204.71.235.55
+<21>1 2025-10-29T11:53:24.000+00:00 server-06 named 39779 - - Failed password for invalid user user4 from 112.249.18.120 port 37600 ssh2
+<0>1 2025-10-29T11:53:42.000+00:00 server-19 cron 57555 - - WARNING: Potential security breach detected from 85.240.171.16
+<11>1 2025-10-29T11:54:00.000+00:00 server-12 systemd 16174 - - Configuration file reloaded
+<68>1 2025-10-29T11:54:18.000+00:00 server-10 sudo 23936 - - Backup completed successfully
+<0>1 2025-10-29T11:54:36.000+00:00 server-09 sudo 58766 - - Service mysql started successfully
+<54>1 2025-10-29T11:54:54.000+00:00 server-13 kernel 42222 - - pam_unix(sshd:session): session opened for user user5 by (uid=0)
+<47>1 2025-10-29T11:55:12.000+00:00 server-15 httpd 27542 - - Service postgresql started successfully
+<33>1 2025-10-29T11:55:30.000+00:00 server-10 sshd 16675 - - User user4 logged out
+<75>1 2025-10-29T11:55:48.000+00:00 server-07 nginx 56591 - - Connection from 182.155.229.125:5247 accepted
+<67>1 2025-10-29T11:56:06.000+00:00 server-03 cron 15825 - - ERROR: Failed to connect to database
+<79>1 2025-10-29T11:56:24.000+00:00 server-14 kernel 3943 - - Failed password for invalid user user2 from 72.129.160.116 port 10289 ssh2
+<2>1 2025-10-29T11:56:42.000+00:00 server-01 postfix 9384 - - Starting HTTP server on port 14670
+<32>1 2025-10-29T11:57:00.000+00:00 server-16 httpd 7937 - - Connection from 122.143.244.216:2758 accepted
+<31>1 2025-10-29T11:57:18.000+00:00 server-08 httpd 5679 - - pam_unix(sshd:session): session opened for user user3 by (uid=0)
+<26>1 2025-10-29T11:57:36.000+00:00 server-20 systemd 16148 - - Failed password for invalid user user2 from 67.92.145.73 port 35754 ssh2
+<44>1 2025-10-29T11:57:54.000+00:00 server-16 firewalld 19127 - - Backup completed successfully
+<10>1 2025-10-29T11:58:12.000+00:00 server-05 named 9995 - - ERROR: Failed to connect to database
+<70>1 2025-10-29T11:58:30.000+00:00 server-07 nginx 13807 - - Connection from 206.206.70.220:49825 accepted
+<30>1 2025-10-29T11:58:48.000+00:00 server-15 postfix 59407 - - Firewall rule added: ACCEPT from 72.66.175.208
+<43>1 2025-10-29T11:59:06.000+00:00 server-14 sshd 53806 - - Memory usage critical: 68% used
+<34>1 2025-10-29T11:59:24.000+00:00 server-06 postfix 4207 - - WARNING: Potential security breach detected from 137.233.160.117
+<22>1 2025-10-29T11:59:42.000+00:00 server-17 firewalld 14007 - - Backup completed successfully
+<20>1 2025-10-29T12:00:00.000+00:00 server-05 httpd 2874 - - Disk usage on /dev/sda1 is at 65%
+<20>1 2025-10-29T12:00:18.000+00:00 server-12 named 44053 - - Firewall rule added: ACCEPT from 189.135.174.42
+<71>1 2025-10-29T12:00:36.000+00:00 server-20 postfix 39017 - - WARNING: Potential security breach detected from 164.52.46.2
+<26>1 2025-10-29T12:00:54.000+00:00 server-02 kernel 51700 - - Accepted publickey for user1 from 165.227.211.117 port 63037 ssh2: RSA SHA256:abc123def456
+<72>1 2025-10-29T12:01:12.000+00:00 server-12 cron 38959 - - Service postgresql started successfully
+<45>1 2025-10-29T12:01:30.000+00:00 server-07 firewalld 14625 - - Memory usage critical: 55% used
+<59>1 2025-10-29T12:01:48.000+00:00 server-19 sshd 24394 - - pam_unix(sshd:session): session opened for user user9 by (uid=0)
+<54>1 2025-10-29T12:02:06.000+00:00 server-15 firewalld 2849 - - pam_unix(sshd:session): session opened for user user7 by (uid=0)
+<61>1 2025-10-29T12:02:24.000+00:00 server-18 named 14205 - - Starting HTTP server on port 53983
+<8>1 2025-10-29T12:02:42.000+00:00 server-02 named 30588 - - Accepted publickey for user8 from 93.192.98.228 port 27341 ssh2: RSA SHA256:abc123def456
+<72>1 2025-10-29T12:03:00.000+00:00 server-03 nginx 39222 - - Memory usage critical: 93% used
+<75>1 2025-10-29T12:03:18.000+00:00 server-04 named 61981 - - User user5 logged out
+<78>1 2025-10-29T12:03:36.000+00:00 server-11 nginx 24712 - - WARNING: Potential security breach detected from 65.172.62.117
+<57>1 2025-10-29T12:03:54.000+00:00 server-18 cron 48271 - - Service httpd started successfully
+<10>1 2025-10-29T12:04:12.000+00:00 server-17 named 62743 - - Disk usage on /dev/sda1 is at 50%
+<33>1 2025-10-29T12:04:30.000+00:00 server-15 postfix 6038 - - Configuration file reloaded
+<34>1 2025-10-29T12:04:48.000+00:00 server-20 named 27008 - - Connection from 193.226.140.236:32261 accepted
+<27>1 2025-10-29T12:05:06.000+00:00 server-05 sshd 44255 - - System reboot required
+<65>1 2025-10-29T12:05:24.000+00:00 server-06 postfix 26736 - - ERROR: Failed to connect to database
+<13>1 2025-10-29T12:05:42.000+00:00 server-10 httpd 18622 - - Configuration file reloaded
+<68>1 2025-10-29T12:06:00.000+00:00 server-10 firewalld 29726 - - Failed password for invalid user user6 from 15.166.195.132 port 43168 ssh2
+<38>1 2025-10-29T12:06:18.000+00:00 server-06 kernel 43163 - - WARNING: Potential security breach detected from 135.110.198.14
+<40>1 2025-10-29T12:06:36.000+00:00 server-05 kernel 51260 - - Service redis started successfully
+<28>1 2025-10-29T12:06:54.000+00:00 server-12 cron 43343 - - System reboot required
+<51>1 2025-10-29T12:07:12.000+00:00 server-14 systemd 38854 - - Firewall rule added: ACCEPT from 58.49.15.43
+<24>1 2025-10-29T12:07:30.000+00:00 server-05 nginx 26149 - - Starting HTTP server on port 35325
+<36>1 2025-10-29T12:07:48.000+00:00 server-18 systemd 25252 - - Connection from 149.78.153.64:12542 accepted
+<39>1 2025-10-29T12:08:06.000+00:00 server-07 firewalld 55825 - - Service postgresql started successfully
+<31>1 2025-10-29T12:08:24.000+00:00 server-19 kernel 6321 - - Backup completed successfully
+<27>1 2025-10-29T12:08:42.000+00:00 server-03 sshd 21483 - - Configuration file reloaded
+<24>1 2025-10-29T12:09:00.000+00:00 server-18 nginx 61824 - - ERROR: Failed to connect to database
+<6>1 2025-10-29T12:09:18.000+00:00 server-06 systemd 11073 - - Accepted publickey for user7 from 162.103.65.71 port 46301 ssh2: RSA SHA256:abc123def456
+<67>1 2025-10-29T12:09:36.000+00:00 server-12 firewalld 33093 - - Disk usage on /dev/sda1 is at 93%
+<56>1 2025-10-29T12:09:54.000+00:00 server-14 postfix 54470 - - Disk usage on /dev/sda1 is at 78%
+<30>1 2025-10-29T12:10:12.000+00:00 server-11 postfix 57045 - - WARNING: Potential security breach detected from 148.45.163.119
+<78>1 2025-10-29T12:10:30.000+00:00 server-15 sshd 59535 - - Service sshd started successfully
+<24>1 2025-10-29T12:10:48.000+00:00 server-05 systemd 43547 - - Starting HTTP server on port 10326
+<18>1 2025-10-29T12:11:06.000+00:00 server-18 cron 17442 - - System reboot required
+<54>1 2025-10-29T12:11:24.000+00:00 server-06 kernel 54970 - - User user1 logged out
+<57>1 2025-10-29T12:11:42.000+00:00 server-14 httpd 36658 - - User user6 logged out
+<50>1 2025-10-29T12:12:00.000+00:00 server-07 kernel 30858 - - ERROR: Failed to connect to database
+<47>1 2025-10-29T12:12:18.000+00:00 server-07 postfix 19413 - - WARNING: Potential security breach detected from 218.28.179.230
+<5>1 2025-10-29T12:12:36.000+00:00 server-07 postfix 49696 - - Accepted publickey for user4 from 162.196.20.252 port 4951 ssh2: RSA SHA256:abc123def456
+<64>1 2025-10-29T12:12:54.000+00:00 server-09 kernel 57589 - - Firewall rule added: ACCEPT from 113.168.199.173
+<7>1 2025-10-29T12:13:12.000+00:00 server-12 postfix 11499 - - Firewall rule added: ACCEPT from 169.46.195.131
+<14>1 2025-10-29T12:13:30.000+00:00 server-01 kernel 52483 - - Accepted publickey for user5 from 113.242.117.41 port 3849 ssh2: RSA SHA256:abc123def456
+<48>1 2025-10-29T12:13:48.000+00:00 server-15 nginx 55097 - - Configuration file reloaded
+<20>1 2025-10-29T12:14:06.000+00:00 server-17 postfix 36922 - - Service httpd started successfully
+<3>1 2025-10-29T12:14:24.000+00:00 server-13 sudo 44866 - - Connection from 223.213.238.21:63107 accepted
+<71>1 2025-10-29T12:14:42.000+00:00 server-03 named 31349 - - Starting HTTP server on port 58492
+<4>1 2025-10-29T12:15:00.000+00:00 server-14 sudo 19756 - - Firewall rule added: ACCEPT from 211.110.248.133
+<47>1 2025-10-29T12:15:18.000+00:00 server-06 systemd 59336 - - Backup completed successfully
+<46>1 2025-10-29T12:15:36.000+00:00 server-13 kernel 8354 - - Service mysql started successfully
+<14>1 2025-10-29T12:15:54.000+00:00 server-19 named 1029 - - System reboot required
+<70>1 2025-10-29T12:16:12.000+00:00 server-07 httpd 15170 - - Connection from 219.118.111.67:29246 accepted
+<14>1 2025-10-29T12:16:30.000+00:00 server-08 kernel 11582 - - Memory usage critical: 75% used
+<1>1 2025-10-29T12:16:48.000+00:00 server-11 kernel 44673 - - Configuration file reloaded
+<15>1 2025-10-29T12:17:06.000+00:00 server-09 httpd 8610 - - Backup completed successfully
+<57>1 2025-10-29T12:17:24.000+00:00 server-18 sshd 37694 - - System reboot required
+<35>1 2025-10-29T12:17:42.000+00:00 server-07 sshd 61692 - - Firewall rule added: ACCEPT from 144.237.35.12
+<51>1 2025-10-29T12:18:00.000+00:00 server-01 named 29124 - - WARNING: Potential security breach detected from 123.180.12.181
+<19>1 2025-10-29T12:18:18.000+00:00 server-02 nginx 47566 - - pam_unix(sshd:session): session opened for user user6 by (uid=0)
+<40>1 2025-10-29T12:18:36.000+00:00 server-20 postfix 53289 - - Backup completed successfully
+<76>1 2025-10-29T12:18:54.000+00:00 server-11 nginx 35066 - - Backup completed successfully
+<62>1 2025-10-29T12:19:12.000+00:00 server-12 postfix 23122 - - Connection from 134.195.157.44:3693 accepted
+<14>1 2025-10-29T12:19:30.000+00:00 server-18 sshd 36782 - - pam_unix(sshd:session): session opened for user user7 by (uid=0)
+<12>1 2025-10-29T12:19:48.000+00:00 server-07 kernel 10816 - - System reboot required
+<16>1 2025-10-29T12:20:06.000+00:00 server-09 cron 63970 - - Accepted publickey for user9 from 198.43.116.72 port 34858 ssh2: RSA SHA256:abc123def456
+<12>1 2025-10-29T12:20:24.000+00:00 server-17 kernel 58010 - - Service sshd started successfully
+<0>1 2025-10-29T12:20:42.000+00:00 server-16 cron 36312 - - Configuration file reloaded
+<70>1 2025-10-29T12:21:00.000+00:00 server-01 httpd 56875 - - Connection from 153.118.89.56:25172 accepted
+<27>1 2025-10-29T12:21:18.000+00:00 server-09 named 1889 - - Backup completed successfully
+<29>1 2025-10-29T12:21:36.000+00:00 server-14 systemd 10787 - - Configuration file reloaded
+<61>1 2025-10-29T12:21:54.000+00:00 server-05 sudo 37499 - - pam_unix(sshd:session): session opened for user user10 by (uid=0)
+<36>1 2025-10-29T12:22:12.000+00:00 server-08 postfix 22464 - - Disk usage on /dev/sda1 is at 61%
+<11>1 2025-10-29T12:22:30.000+00:00 server-05 systemd 55640 - - Starting HTTP server on port 20230
+<68>1 2025-10-29T12:22:48.000+00:00 server-15 nginx 10801 - - User user8 logged out
+<21>1 2025-10-29T12:23:06.000+00:00 server-01 httpd 63490 - - Connection from 213.67.128.36:4609 accepted
+<21>1 2025-10-29T12:23:24.000+00:00 server-12 httpd 65054 - - Connection from 129.222.117.22:4112 accepted
+<48>1 2025-10-29T12:23:42.000+00:00 server-04 sshd 44171 - - Accepted publickey for user9 from 77.112.214.171 port 2206 ssh2: RSA SHA256:abc123def456
+<75>1 2025-10-29T12:24:00.000+00:00 server-20 kernel 14849 - - Failed password for invalid user user4 from 65.180.69.138 port 47654 ssh2
+<15>1 2025-10-29T12:24:18.000+00:00 server-01 systemd 39769 - - Accepted publickey for user5 from 221.23.198.25 port 51519 ssh2: RSA SHA256:abc123def456
+<68>1 2025-10-29T12:24:36.000+00:00 server-08 cron 34393 - - Starting HTTP server on port 31559
+<52>1 2025-10-29T12:24:54.000+00:00 server-05 httpd 25584 - - User user6 logged out
+<72>1 2025-10-29T12:25:12.000+00:00 server-10 named 34285 - - Memory usage critical: 78% used
+<12>1 2025-10-29T12:25:30.000+00:00 server-02 firewalld 38211 - - ERROR: Failed to connect to database
+<48>1 2025-10-29T12:25:48.000+00:00 server-13 kernel 4397 - - Disk usage on /dev/sda1 is at 82%
+<79>1 2025-10-29T12:26:06.000+00:00 server-02 firewalld 53570 - - ERROR: Failed to connect to database
+<43>1 2025-10-29T12:26:24.000+00:00 server-18 sshd 39950 - - Accepted publickey for user8 from 149.172.253.245 port 8345 ssh2: RSA SHA256:abc123def456
+<79>1 2025-10-29T12:26:42.000+00:00 server-14 named 55478 - - System reboot required
+<77>1 2025-10-29T12:27:00.000+00:00 server-12 httpd 38895 - - WARNING: Potential security breach detected from 213.104.162.71
+<29>1 2025-10-29T12:27:18.000+00:00 server-10 sshd 48612 - - Disk usage on /dev/sda1 is at 78%
+<69>1 2025-10-29T12:27:36.000+00:00 server-09 named 2021 - - Service sshd started successfully
+<75>1 2025-10-29T12:27:54.000+00:00 server-20 firewalld 48258 - - Backup completed successfully
+<65>1 2025-10-29T12:28:12.000+00:00 server-09 postfix 62529 - - Configuration file reloaded
+<10>1 2025-10-29T12:28:30.000+00:00 server-03 kernel 2706 - - ERROR: Failed to connect to database
+<30>1 2025-10-29T12:28:48.000+00:00 server-10 named 13699 - - Failed password for invalid user user5 from 204.190.234.231 port 55200 ssh2
+<31>1 2025-10-29T12:29:06.000+00:00 server-17 httpd 59852 - - Accepted publickey for user7 from 22.20.165.77 port 49580 ssh2: RSA SHA256:abc123def456
+<78>1 2025-10-29T12:29:24.000+00:00 server-01 firewalld 34778 - - Memory usage critical: 71% used
+<24>1 2025-10-29T12:29:42.000+00:00 server-07 cron 27711 - - Failed password for invalid user user7 from 175.120.199.89 port 16245 ssh2
+<51>1 2025-10-29T12:30:00.000+00:00 server-19 nginx 21624 - - Firewall rule added: ACCEPT from 67.101.82.99
+<52>1 2025-10-29T12:30:18.000+00:00 server-01 cron 42940 - - ERROR: Failed to connect to database
+<66>1 2025-10-29T12:30:36.000+00:00 server-17 httpd 13168 - - Connection from 25.97.54.210:35358 accepted
+<52>1 2025-10-29T12:30:54.000+00:00 server-08 firewalld 10980 - - Connection from 180.214.77.5:8916 accepted
+<61>1 2025-10-29T12:31:12.000+00:00 server-07 cron 6706 - - Memory usage critical: 52% used
+<8>1 2025-10-29T12:31:30.000+00:00 server-10 named 54416 - - Memory usage critical: 68% used
+<26>1 2025-10-29T12:31:48.000+00:00 server-12 cron 7128 - - Firewall rule added: ACCEPT from 33.121.250.38
+<61>1 2025-10-29T12:32:06.000+00:00 server-07 httpd 14884 - - Firewall rule added: ACCEPT from 94.61.113.65
+<73>1 2025-10-29T12:32:24.000+00:00 server-14 postfix 51911 - - Firewall rule added: ACCEPT from 125.140.92.158
+<13>1 2025-10-29T12:32:42.000+00:00 server-03 sudo 35295 - - Firewall rule added: ACCEPT from 214.21.147.74
+<6>1 2025-10-29T12:33:00.000+00:00 server-02 cron 13971 - - Connection from 201.6.130.230:35161 accepted
+<22>1 2025-10-29T12:33:18.000+00:00 server-01 firewalld 12813 - - Disk usage on /dev/sda1 is at 56%
+<27>1 2025-10-29T12:33:36.000+00:00 server-14 kernel 64378 - - System reboot required
+<43>1 2025-10-29T12:33:54.000+00:00 server-06 nginx 30967 - - pam_unix(sshd:session): session opened for user user3 by (uid=0)
+<2>1 2025-10-29T12:34:12.000+00:00 server-04 postfix 56528 - - Firewall rule added: ACCEPT from 95.148.252.112
+<1>1 2025-10-29T12:34:30.000+00:00 server-01 cron 11298 - - Backup completed successfully
+<68>1 2025-10-29T12:34:48.000+00:00 server-10 systemd 10316 - - Configuration file reloaded
+<46>1 2025-10-29T12:35:06.000+00:00 server-09 cron 64860 - - Memory usage critical: 74% used
+<72>1 2025-10-29T12:35:24.000+00:00 server-03 systemd 5475 - - Backup completed successfully
+<17>1 2025-10-29T12:35:42.000+00:00 server-11 httpd 64100 - - Failed password for invalid user user2 from 37.220.4.63 port 44713 ssh2
+<0>1 2025-10-29T12:36:00.000+00:00 server-17 named 1498 - - Connection from 197.247.118.145:30328 accepted
+<23>1 2025-10-29T12:36:18.000+00:00 server-20 postfix 30915 - - Configuration file reloaded
+<67>1 2025-10-29T12:36:36.000+00:00 server-15 postfix 52475 - - pam_unix(sshd:session): session opened for user user8 by (uid=0)
+<30>1 2025-10-29T12:36:54.000+00:00 server-08 sshd 1502 - - Memory usage critical: 77% used
+<53>1 2025-10-29T12:37:12.000+00:00 server-15 sshd 18932 - - Configuration file reloaded
+<13>1 2025-10-29T12:37:30.000+00:00 server-16 systemd 55477 - - Configuration file reloaded
+<7>1 2025-10-29T12:37:48.000+00:00 server-13 firewalld 33026 - - Disk usage on /dev/sda1 is at 52%
+<56>1 2025-10-29T12:38:06.000+00:00 server-16 kernel 55806 - - WARNING: Potential security breach detected from 124.91.224.93
+<51>1 2025-10-29T12:38:24.000+00:00 server-09 sudo 35958 - - User user8 logged out
+<54>1 2025-10-29T12:38:42.000+00:00 server-06 cron 35401 - - Firewall rule added: ACCEPT from 103.68.95.167
+<52>1 2025-10-29T12:39:00.000+00:00 server-08 postfix 14777 - - Firewall rule added: ACCEPT from 30.15.243.109
+<4>1 2025-10-29T12:39:18.000+00:00 server-02 systemd 19258 - - WARNING: Potential security breach detected from 99.18.75.112
+<3>1 2025-10-29T12:39:36.000+00:00 server-09 sshd 6358 - - Failed password for invalid user user5 from 208.160.109.101 port 47358 ssh2
+<17>1 2025-10-29T12:39:54.000+00:00 server-01 cron 10996 - - Service httpd started successfully
+<79>1 2025-10-29T12:40:12.000+00:00 server-19 systemd 63225 - - System reboot required
+<59>1 2025-10-29T12:40:30.000+00:00 server-09 named 60212 - - Memory usage critical: 66% used
+<12>1 2025-10-29T12:40:48.000+00:00 server-18 firewalld 11847 - - Disk usage on /dev/sda1 is at 54%
+<18>1 2025-10-29T12:41:06.000+00:00 server-16 cron 16683 - - Service httpd started successfully
+<3>1 2025-10-29T12:41:24.000+00:00 server-08 named 49499 - - Connection from 172.157.29.250:29258 accepted
+<25>1 2025-10-29T12:41:42.000+00:00 server-10 sudo 15896 - - Memory usage critical: 68% used
+<51>1 2025-10-29T12:42:00.000+00:00 server-15 sudo 45823 - - Connection from 92.233.32.71:61932 accepted
+<57>1 2025-10-29T12:42:18.000+00:00 server-05 firewalld 20527 - - Disk usage on /dev/sda1 is at 79%
+<49>1 2025-10-29T12:42:36.000+00:00 server-10 sshd 54753 - - Starting HTTP server on port 44215
+<5>1 2025-10-29T12:42:54.000+00:00 server-16 postfix 9661 - - WARNING: Potential security breach detected from 46.81.242.149
+<13>1 2025-10-29T12:43:12.000+00:00 server-18 sudo 46758 - - Service postgresql started successfully
+<36>1 2025-10-29T12:43:30.000+00:00 server-04 postfix 44415 - - Backup completed successfully
+<59>1 2025-10-29T12:43:48.000+00:00 server-01 systemd 38152 - - Firewall rule added: ACCEPT from 61.184.210.243
+<66>1 2025-10-29T12:44:06.000+00:00 server-15 postfix 21543 - - Memory usage critical: 62% used
+<77>1 2025-10-29T12:44:24.000+00:00 server-08 postfix 9529 - - System reboot required
+<56>1 2025-10-29T12:44:42.000+00:00 server-09 kernel 19809 - - Firewall rule added: ACCEPT from 203.155.196.141
+<30>1 2025-10-29T12:45:00.000+00:00 server-19 sudo 59229 - - Failed password for invalid user user7 from 208.25.48.105 port 4399 ssh2
+<59>1 2025-10-29T12:45:18.000+00:00 server-14 sudo 5358 - - Memory usage critical: 63% used
+<32>1 2025-10-29T12:45:36.000+00:00 server-03 cron 52936 - - Backup completed successfully
+<43>1 2025-10-29T12:45:54.000+00:00 server-04 sudo 17907 - - Memory usage critical: 83% used
+<69>1 2025-10-29T12:46:12.000+00:00 server-02 cron 40725 - - Failed password for invalid user user10 from 43.142.49.58 port 42981 ssh2
+<32>1 2025-10-29T12:46:30.000+00:00 server-06 kernel 39874 - - WARNING: Potential security breach detected from 195.152.147.232
+<37>1 2025-10-29T12:46:48.000+00:00 server-15 firewalld 31883 - - User user10 logged out
+<14>1 2025-10-29T12:47:06.000+00:00 server-04 cron 15430 - - Connection from 33.29.26.206:2559 accepted
+<28>1 2025-10-29T12:47:24.000+00:00 server-03 sudo 19958 - - User user3 logged out
+<58>1 2025-10-29T12:47:42.000+00:00 server-13 nginx 14139 - - User user9 logged out
+<35>1 2025-10-29T12:48:00.000+00:00 server-13 nginx 60100 - - Starting HTTP server on port 61485
+<45>1 2025-10-29T12:48:18.000+00:00 server-05 named 62834 - - Disk usage on /dev/sda1 is at 65%
+<5>1 2025-10-29T12:48:36.000+00:00 server-01 named 15786 - - Disk usage on /dev/sda1 is at 54%
+<53>1 2025-10-29T12:48:54.000+00:00 server-17 systemd 27421 - - Service httpd started successfully
+<17>1 2025-10-29T12:49:12.000+00:00 server-10 cron 9836 - - Accepted publickey for user6 from 164.68.35.218 port 52636 ssh2: RSA SHA256:abc123def456
+<37>1 2025-10-29T12:49:30.000+00:00 server-11 httpd 65123 - - Starting HTTP server on port 62188
+<50>1 2025-10-29T12:49:48.000+00:00 server-05 firewalld 59879 - - Connection from 1.120.127.234:18761 accepted
+<41>1 2025-10-29T12:50:06.000+00:00 server-18 httpd 63604 - - System reboot required
+<54>1 2025-10-29T12:50:24.000+00:00 server-17 named 6039 - - Connection from 81.243.210.15:30043 accepted
+<35>1 2025-10-29T12:50:42.000+00:00 server-10 cron 46167 - - WARNING: Potential security breach detected from 76.224.2.110
+<61>1 2025-10-29T12:51:00.000+00:00 server-10 sudo 60629 - - Configuration file reloaded
+<56>1 2025-10-29T12:51:18.000+00:00 server-18 firewalld 43428 - - System reboot required
+<3>1 2025-10-29T12:51:36.000+00:00 server-18 sshd 8798 - - Failed password for invalid user user10 from 197.232.9.72 port 36544 ssh2
+<10>1 2025-10-29T12:51:54.000+00:00 server-01 cron 29572 - - Configuration file reloaded
+<12>1 2025-10-29T12:52:12.000+00:00 server-18 nginx 14384 - - Accepted publickey for user1 from 223.109.210.212 port 50413 ssh2: RSA SHA256:abc123def456
+<9>1 2025-10-29T12:52:30.000+00:00 server-12 cron 42219 - - Disk usage on /dev/sda1 is at 70%
+<61>1 2025-10-29T12:52:48.000+00:00 server-14 sshd 42036 - - pam_unix(sshd:session): session opened for user user3 by (uid=0)
+<67>1 2025-10-29T12:53:06.000+00:00 server-02 httpd 22539 - - Accepted publickey for user8 from 145.128.206.58 port 17690 ssh2: RSA SHA256:abc123def456
+<13>1 2025-10-29T12:53:24.000+00:00 server-19 sshd 60031 - - Disk usage on /dev/sda1 is at 69%
+<25>1 2025-10-29T12:53:42.000+00:00 server-08 sshd 61212 - - ERROR: Failed to connect to database
+<11>1 2025-10-29T12:54:00.000+00:00 server-16 sudo 43723 - - System reboot required
+<15>1 2025-10-29T12:54:18.000+00:00 server-19 kernel 61582 - - System reboot required
+<59>1 2025-10-29T12:54:36.000+00:00 server-06 nginx 22386 - - Failed password for invalid user user10 from 63.220.228.6 port 58773 ssh2
+<73>1 2025-10-29T12:54:54.000+00:00 server-10 cron 63167 - - Service httpd started successfully
+<70>1 2025-10-29T12:55:12.000+00:00 server-13 cron 6075 - - Connection from 8.83.246.137:33488 accepted
+<9>1 2025-10-29T12:55:30.000+00:00 server-01 nginx 14995 - - WARNING: Potential security breach detected from 83.233.178.106
+<30>1 2025-10-29T12:55:48.000+00:00 server-12 nginx 64716 - - Configuration file reloaded
+<74>1 2025-10-29T12:56:06.000+00:00 server-19 systemd 8237 - - Accepted publickey for user1 from 37.190.78.181 port 53421 ssh2: RSA SHA256:abc123def456
+<14>1 2025-10-29T12:56:24.000+00:00 server-07 firewalld 51814 - - Failed password for invalid user user3 from 172.16.45.188 port 9362 ssh2
+<48>1 2025-10-29T12:56:42.000+00:00 server-09 kernel 12502 - - Firewall rule added: ACCEPT from 22.20.177.52
+<32>1 2025-10-29T12:57:00.000+00:00 server-15 httpd 53737 - - Firewall rule added: ACCEPT from 59.177.7.40
+<37>1 2025-10-29T12:57:18.000+00:00 server-12 sshd 8998 - - User user5 logged out
+<79>1 2025-10-29T12:57:36.000+00:00 server-17 cron 25834 - - Connection from 29.21.242.156:54788 accepted
+<27>1 2025-10-29T12:57:54.000+00:00 server-10 kernel 11470 - - Firewall rule added: ACCEPT from 186.168.131.85
+<21>1 2025-10-29T12:58:12.000+00:00 server-19 firewalld 16357 - - pam_unix(sshd:session): session opened for user user4 by (uid=0)
+<41>1 2025-10-29T12:58:30.000+00:00 server-05 nginx 17583 - - Accepted publickey for user4 from 111.188.175.65 port 43230 ssh2: RSA SHA256:abc123def456
+<4>1 2025-10-29T12:58:48.000+00:00 server-14 nginx 43879 - - Firewall rule added: ACCEPT from 40.177.103.226
+<64>1 2025-10-29T12:59:06.000+00:00 server-04 kernel 3170 - - Accepted publickey for user8 from 50.9.17.238 port 59520 ssh2: RSA SHA256:abc123def456
+<33>1 2025-10-29T12:59:24.000+00:00 server-13 kernel 54226 - - Firewall rule added: ACCEPT from 213.154.239.36
+<3>1 2025-10-29T12:59:42.000+00:00 server-18 sshd 31361 - - Firewall rule added: ACCEPT from 135.239.200.114
